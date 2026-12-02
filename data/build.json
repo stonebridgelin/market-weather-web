@@ -2,33 +2,33 @@
  "T0": "2026-11-02",
  "contract": "t03-contract-1",
  "frontend_sha256": "c1a778ebff96d98cc805b6bb2228965759b9a1860f9772a3e702a02c8c23aa55",
- "generated_at_et": "2026-11-30T22:40:09-05:00",
+ "generated_at_et": "2026-12-01T22:40:10-05:00",
  "generator_sha256": "f3d7d960144303cacaf929f9c7f6b9e831242c87daa81041fe77e8ed2cbf9d24",
  "input_fingerprint": {
   "ledger": [
-   2520,
-   "a3455ea82f7388768f5b2ee8b6c450020d71b94c5b33d3d2badc0e295f6057a2"
+   2635,
+   "3f46619cc07a68805aeeba348b67783deadd31449f4272f3fb45a9c438f2cd86"
   ],
   "params": [
    4047,
    "7c20cbfdaf06cbf1ebf5f2dbd8775daf9fbe4b7d2bf3a5ebdb3d16f33a369485"
   ],
   "payloads": [
-   65069,
-   "75de5a560ae527987b3349517e9eb84f9a5f281e3a66d9993ac748da0d0ce564"
+   68680,
+   "db76c09ce9f554a87e23c6ad714ff9c6701535e564f961c16de95c5104a3e50b"
   ],
   "receipts": [
-   6783,
-   "99d97680d21ca2e7ca0c90394e08c73d54effe5759f1e74c1e172a8cbe537867"
+   7116,
+   "bce5e2092844421604a7d5a6b98343618b71c504953dc14e1fd44ba47f731f77"
   ]
  },
- "last_payload_hash": "2c14b9b1f66a4c3fc1d179a209bb89cb6a53b89a899d5a9f76eab82ec8285f73",
- "latest_record_date": "2026-11-30",
- "ledger_rows_published": 20,
- "payload_lines": 20,
+ "last_payload_hash": "4a136173849a16d3a6eebb18392cec3965b104d83bee00eff307bf32bcf51f31",
+ "latest_record_date": "2026-12-01",
+ "ledger_rows_published": 21,
+ "payload_lines": 21,
  "phase": "not_before_T0",
- "prefix_end_date": "2026-11-30",
- "version": "a49914f32eaec16b99fd96a3000769d13a57ada821471018eb3e399b4ad7a12a",
- "wprime_display_sha256": "751e386c1a1008b2681931f9d6727a6d212c131f179bc49cb63af17a2f5bdb87",
+ "prefix_end_date": "2026-12-01",
+ "version": "0382e11e3194e8362bda87f0aecd85e563cc6697677f8f9c535e04bbc303d92f",
+ "wprime_display_sha256": "efb618a45fd81608aefecaade43de2f0d3acf648316fb2a6bcb8e777a0a060ff",
  "wprime_launch_date": "2026-11-16"
 }

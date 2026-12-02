@@ -13,14 +13,14 @@
   "w_prime_red": "至少两盏组成灯同时触发（组成灯涉及价格趋势、波动与信用）。"
  },
  "row": {
-  "L1": 1,
-  "L2": 1,
+  "L1": 0,
+  "L2": 0,
   "L3": 1,
-  "L4": 1,
+  "L4": 0,
   "L5": null,
   "PU": 1,
   "PU_B": 1,
-  "S1": 1,
+  "S1": 0,
   "SM1_counter": 0,
   "SM1_event": "",
   "SM1_state": 1,
@@ -42,19 +42,19 @@
   "SM4_n_available": 3,
   "SM4_n_good": 0,
   "SM4_state": 1,
-  "W": 1,
-  "W3": 1,
-  "chain_line": 20,
+  "W": 0,
+  "W3": 0,
+  "chain_line": 21,
   "clock_freeze": "ok",
   "clock_start": "ok",
-  "date": "2026-11-30",
+  "date": "2026-12-01",
   "is_backfill": false,
   "ledger_pending": false,
   "links": {
-   "clock": "https://github.com/stonebridgelin/market-weather-site/tree/main/attest/clock/2026-11-30",
+   "clock": "https://github.com/stonebridgelin/market-weather-site/tree/main/attest/clock/2026-12-01",
    "day_list": "https://github.com/stonebridgelin/market-weather-site/blob/main/attest/day_list.csv",
-   "payload": "https://github.com/stonebridgelin/market-weather-site/blob/main/attest/rwarn_forward_payloads.jsonl#L20",
-   "tsa": "https://github.com/stonebridgelin/market-weather-site/tree/main/attest/tsa/2026-11-30"
+   "payload": "https://github.com/stonebridgelin/market-weather-site/blob/main/attest/rwarn_forward_payloads.jsonl#L21",
+   "tsa": "https://github.com/stonebridgelin/market-weather-site/tree/main/attest/tsa/2026-12-01"
   },
   "mr_A": 1,
   "mr_A_status": "ok",
@@ -62,35 +62,35 @@
   "mr_B_status": "ok",
   "mr_status": "ok",
   "n_available": 4,
-  "n_lit": 4,
-  "obs_oas": "2026-11-27",
-  "obs_spx": "2026-11-30",
-  "obs_vix": "2026-11-30",
+  "n_lit": 1,
+  "obs_oas": "2026-11-30",
+  "obs_spx": "2026-12-01",
+  "obs_vix": "2026-12-01",
   "on_time_local": true,
-  "payload_hash": "2c14b9b1f66a4c3fc1d179a209bb89cb6a53b89a899d5a9f76eab82ec8285f73",
+  "payload_hash": "4a136173849a16d3a6eebb18392cec3965b104d83bee00eff307bf32bcf51f31",
   "receipts": [
    {
-    "conservative_time": "2026-11-30T23:05:10.000000+00:00",
+    "conservative_time": "2026-12-01T23:05:10.000000+00:00",
     "evidence": "ok",
-    "gen_time": "2026-11-30T23:05:09.000000+00:00",
+    "gen_time": "2026-12-01T23:05:09.000000+00:00",
     "tsa": "globalsign",
-    "tsr_file": "tsa/2026-11-30/globalsign_1.tsr",
+    "tsr_file": "tsa/2026-12-01/globalsign_1.tsr",
     "valid": "True"
    }
   ],
-  "spx_close": 7344.72998046875
+  "spx_close": 7404.2001953125
  },
- "version": "a49914f32eaec16b99fd96a3000769d13a57ada821471018eb3e399b4ad7a12a",
+ "version": "0382e11e3194e8362bda87f0aecd85e563cc6697677f8f9c535e04bbc303d92f",
  "wprime": {
   "a_prime": 4,
-  "date": "2026-11-30",
-  "g2": 1,
-  "n_prime": 4,
+  "date": "2026-12-01",
+  "g2": 0,
+  "n_prime": 1,
   "phase": "live",
   "reason": null,
   "reason_text": null,
   "status": "computed",
-  "tier": "red",
-  "w_prime": 1
+  "tier": "none",
+  "w_prime": 0
  }
 }
