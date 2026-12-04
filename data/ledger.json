@@ -573,7 +573,33 @@
    "date": "2026-12-02",
    "on_time_local": true,
    "payload_hash": "3e92f9e717f089f4d09a7b47d629f731609695083ee6b6c9857efa8fef10b822"
+  },
+  {
+   "SM1_counter": 0,
+   "SM1_event": "",
+   "SM1_state": 1,
+   "SM2_counter": 0,
+   "SM2_event": "",
+   "SM2_state": 1,
+   "SM3_counter": 0,
+   "SM3_event": "",
+   "SM3_state": 1,
+   "SM4_angles": [
+    "0",
+    "0",
+    "-",
+    "-",
+    "1"
+   ],
+   "SM4_counter": 0,
+   "SM4_event": "",
+   "SM4_n_available": 3,
+   "SM4_n_good": 1,
+   "SM4_state": 1,
+   "date": "2026-12-03",
+   "on_time_local": true,
+   "payload_hash": "d9091e218af770e62bffce5ec38b36b13f428d9f03e5dabb09d93f983298fc4d"
   }
  ],
- "version": "9ff8d58b2b184b68eb57ce2d77ab8a73cc7a3cf3707d318df0cc7a3fab130b62"
+ "version": "163fa2edc0fb5381f7d972b299a021413b3a1e4fa9bc3be84837b1d1fc3c65ca"
 }
