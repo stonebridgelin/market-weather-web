@@ -7383,9 +7383,22 @@
    "status": "computed",
    "tier": "none",
    "w_prime": 0
+  },
+  {
+   "a_prime": 4,
+   "commit": "27968fa9b2afc646c078be6960ecf711af5ecfca491f7859d0e445f4e1ea3604",
+   "date": "2026-12-04",
+   "g2": 0,
+   "n_prime": 3,
+   "phase": "live",
+   "reason": null,
+   "reason_text": null,
+   "status": "computed",
+   "tier": "red",
+   "w_prime": 1
   }
  ],
  "schema": "mw-wprime-display/2",
  "switch_record_date": "2026-11-16",
- "version": "163fa2edc0fb5381f7d972b299a021413b3a1e4fa9bc3be84837b1d1fc3c65ca"
+ "version": "87057302a7400bf8fff97951bd7afb194fc99e069aa10804cbe10539be20e2a6"
 }
