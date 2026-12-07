@@ -1,5 +1,5 @@
 {
- "backtest_end": "2026-11-13",
+ "backtest_end": "2026-11-24",
  "backtest_rows": [
   {
    "a_prime": 4,
@@ -7210,102 +7210,83 @@
    "spx_close": 7561.669922,
    "tier": "none",
    "w_prime": 0
-  }
- ],
- "backtest_start": "2024-01-02",
- "launch_date": "2026-11-16",
- "rows": [
+  },
   {
    "a_prime": 4,
-   "commit": "154eee3f0faba55bf4d20e303be4f24e0b74b05b1a71e7f4b3ea8f6b378ece4f",
    "date": "2026-11-16",
    "g2": 0,
    "n_prime": 2,
-   "phase": "live",
-   "reason": null,
-   "reason_text": null,
-   "status": "computed",
+   "source": "backtest",
+   "spx_close": 7416.589844,
    "tier": "red",
    "w_prime": 1
   },
   {
-   "a_prime": 2,
-   "commit": "874cadfbb04f5c23f2e03f95712bebf00f1046e0c20844822ba06cddc407b94e",
+   "a_prime": 4,
    "date": "2026-11-17",
    "g2": 0,
-   "n_prime": null,
-   "phase": "live",
-   "reason": null,
-   "reason_text": null,
-   "status": "computed",
-   "tier": "missing",
-   "w_prime": null
-  },
-  {
-   "a_prime": 2,
-   "commit": "19c8943c54d34c9af00aa6614422ce3425605dab6cc4e97d7a556b3259ff34ed",
-   "date": "2026-11-18",
-   "g2": 0,
-   "n_prime": null,
-   "phase": "live",
-   "reason": null,
-   "reason_text": null,
-   "status": "computed",
-   "tier": "missing",
-   "w_prime": null
+   "n_prime": 3,
+   "source": "backtest",
+   "spx_close": 7340.529785,
+   "tier": "red",
+   "w_prime": 1
   },
   {
    "a_prime": 4,
-   "commit": "cf820fffe2ad56db510054027c43343bbb322cc3d34a46e882ab383c621945da",
+   "date": "2026-11-18",
+   "g2": 0,
+   "n_prime": 3,
+   "source": "backtest",
+   "spx_close": 7323.629883,
+   "tier": "red",
+   "w_prime": 1
+  },
+  {
+   "a_prime": 4,
    "date": "2026-11-19",
    "g2": 0,
    "n_prime": 3,
-   "phase": "live",
-   "reason": null,
-   "reason_text": null,
-   "status": "computed",
+   "source": "backtest",
+   "spx_close": 7175.830078,
    "tier": "red",
    "w_prime": 1
   },
   {
    "a_prime": 4,
-   "commit": "8ccba01f36212e9cf2f9ce63b2af0393e308e79b1d14f6f5a83be6012c4179f1",
    "date": "2026-11-20",
    "g2": 0,
    "n_prime": 3,
-   "phase": "live",
-   "reason": null,
-   "reason_text": null,
-   "status": "computed",
+   "source": "backtest",
+   "spx_close": 6910.390137,
    "tier": "red",
    "w_prime": 1
   },
   {
    "a_prime": 4,
-   "commit": "4900633d162a286ad5716e0ac1c24aa26e9066c5f6e9b215cb15fa9d5236568d",
    "date": "2026-11-23",
    "g2": 1,
    "n_prime": 4,
-   "phase": "live",
-   "reason": null,
-   "reason_text": null,
-   "status": "computed",
+   "source": "backtest",
+   "spx_close": 7237.169922,
    "tier": "red",
    "w_prime": 1
   },
   {
-   "a_prime": 2,
-   "commit": "3c334f211279f7b429fd11292c510e40eac59ce38338a3fc4138f5985ee3b34f",
+   "a_prime": 4,
    "date": "2026-11-24",
    "g2": 1,
-   "n_prime": null,
-   "phase": "live",
-   "reason": null,
-   "reason_text": null,
-   "status": "computed",
-   "tier": "yellow_red_unknown",
-   "w_prime": null
-  },
+   "n_prime": 4,
+   "source": "backtest",
+   "spx_close": 7201.089844,
+   "tier": "red",
+   "w_prime": 1
+  }
+ ],
+ "backtest_start": "2024-01-02",
+ "display_rebase_sha256": "ba5e274c42a94f8813894a5a789b9c673cf64669b97f09600f05f908ab69baef",
+ "forward_start": "2026-11-25",
+ "launch_date": "2026-11-16",
+ "rows": [
   {
    "a_prime": 4,
    "commit": "4cb63dfe4c2a3b510da2d13b084bac42c871f114c9a58894ed9aebadc15c9274",
@@ -7398,7 +7379,7 @@
    "w_prime": 1
   }
  ],
- "schema": "mw-wprime-display/2",
+ "schema": "mw-wprime-display/3",
  "switch_record_date": "2026-11-16",
- "version": "87057302a7400bf8fff97951bd7afb194fc99e069aa10804cbe10539be20e2a6"
+ "version": "2ad596280b13a8f186cd7fecfab998e321e31e87043b6ba051709a664b46e04f"
 }
