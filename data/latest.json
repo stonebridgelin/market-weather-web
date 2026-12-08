@@ -44,17 +44,17 @@
   "SM4_state": 1,
   "W": 1,
   "W3": 1,
-  "chain_line": 24,
+  "chain_line": 25,
   "clock_freeze": "ok",
   "clock_start": "ok",
-  "date": "2026-12-04",
+  "date": "2026-12-07",
   "is_backfill": false,
   "ledger_pending": false,
   "links": {
-   "clock": "https://github.com/stonebridgelin/market-weather-site/tree/main/attest/clock/2026-12-04",
+   "clock": "https://github.com/stonebridgelin/market-weather-site/tree/main/attest/clock/2026-12-07",
    "day_list": "https://github.com/stonebridgelin/market-weather-site/blob/main/attest/day_list.csv",
-   "payload": "https://github.com/stonebridgelin/market-weather-site/blob/main/attest/rwarn_forward_payloads.jsonl#L24",
-   "tsa": "https://github.com/stonebridgelin/market-weather-site/tree/main/attest/tsa/2026-12-04"
+   "payload": "https://github.com/stonebridgelin/market-weather-site/blob/main/attest/rwarn_forward_payloads.jsonl#L25",
+   "tsa": "https://github.com/stonebridgelin/market-weather-site/tree/main/attest/tsa/2026-12-07"
   },
   "mr_A": 1,
   "mr_A_status": "ok",
@@ -63,27 +63,27 @@
   "mr_status": "ok",
   "n_available": 4,
   "n_lit": 3,
-  "obs_oas": "2026-12-03",
-  "obs_spx": "2026-12-04",
-  "obs_vix": "2026-12-04",
+  "obs_oas": "2026-12-04",
+  "obs_spx": "2026-12-07",
+  "obs_vix": "2026-12-07",
   "on_time_local": true,
-  "payload_hash": "fdd835f125be7d2ef01cb3b1c4860a8602e38f8178087ce91c37d4c6b6f54b42",
+  "payload_hash": "cf326513692697160a8ab1e181a24c1e808d81849a041ef92c85484f7afad681",
   "receipts": [
    {
-    "conservative_time": "2026-12-04T23:05:11.000000+00:00",
+    "conservative_time": "2026-12-07T23:05:11.000000+00:00",
     "evidence": "ok",
-    "gen_time": "2026-12-04T23:05:10.000000+00:00",
+    "gen_time": "2026-12-07T23:05:10.000000+00:00",
     "tsa": "globalsign",
-    "tsr_file": "tsa/2026-12-04/globalsign_1.tsr",
+    "tsr_file": "tsa/2026-12-07/globalsign_1.tsr",
     "valid": "True"
    }
   ],
-  "spx_close": 7297.06982421875
+  "spx_close": 7222.5400390625
  },
- "version": "2ad596280b13a8f186cd7fecfab998e321e31e87043b6ba051709a664b46e04f",
+ "version": "9b8a9bec4f09c5f8addcf8c5b3052a790927f321745a998d3095112ab8e026d4",
  "wprime": {
   "a_prime": 4,
-  "date": "2026-12-04",
+  "date": "2026-12-07",
   "g2": 0,
   "n_prime": 3,
   "phase": "live",

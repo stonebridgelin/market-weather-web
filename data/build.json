@@ -2,34 +2,34 @@
  "T0": "2026-11-02",
  "contract": "t03-contract-1",
  "display_rebase_sha256": "ba5e274c42a94f8813894a5a789b9c673cf64669b97f09600f05f908ab69baef",
- "frontend_sha256": "0e10c3ab507ca5f46a3e5cbe155a14d1d7a6aaf8e48e4ffdcd1b139d31d3dcaa",
- "generated_at_et": "2026-12-07T09:13:03-05:00",
+ "frontend_sha256": "ae707235352990bdf85118eb1737a2109ffa4797828cc7225befa5377b32c7c5",
+ "generated_at_et": "2026-12-07T22:40:16-05:00",
  "generator_sha256": "a0b53bcd4ab983673c58e6e497c19b8cf6b6ad6434a2c8bbbcd716e17a612a46",
  "input_fingerprint": {
   "ledger": [
-   2980,
-   "5266e08daa3996f2e1175e6a841d12066984d9092ff4b6afeaeae5c9ad660f39"
+   3095,
+   "2c14fb8ee926a0f5d72cc6e00ce8c9d831565623dabbee07f9ba2e24a4ddb3f0"
   ],
   "params": [
    4047,
    "7c20cbfdaf06cbf1ebf5f2dbd8775daf9fbe4b7d2bf3a5ebdb3d16f33a369485"
   ],
   "payloads": [
-   79477,
-   "230fdbf1af20edd9d18a55ac9aa92346e09270ba7200689c9d5aab74f7510423"
+   83080,
+   "965e95b42ffb678e70d26056057bcf457d9a807c82c251f3cabe53984dc2a80a"
   ],
   "receipts": [
-   8115,
-   "ff9f375cbae33a243844318454d7341b52ef879e44c149665fc014016e31ea96"
+   8448,
+   "8feb0492b2ddaacf23b1e2eaf6b15c24b21b1747c0b456d5aa018fe312630270"
   ]
  },
- "last_payload_hash": "fdd835f125be7d2ef01cb3b1c4860a8602e38f8178087ce91c37d4c6b6f54b42",
- "latest_record_date": "2026-12-04",
- "ledger_rows_published": 24,
- "payload_lines": 24,
+ "last_payload_hash": "cf326513692697160a8ab1e181a24c1e808d81849a041ef92c85484f7afad681",
+ "latest_record_date": "2026-12-07",
+ "ledger_rows_published": 25,
+ "payload_lines": 25,
  "phase": "not_before_T0",
- "prefix_end_date": "2026-12-04",
- "version": "2ad596280b13a8f186cd7fecfab998e321e31e87043b6ba051709a664b46e04f",
- "wprime_display_sha256": "61d0decf4628bce9313c0a0e3557bc2c9abfd740a6a20322d87952da9abd2010",
+ "prefix_end_date": "2026-12-07",
+ "version": "9b8a9bec4f09c5f8addcf8c5b3052a790927f321745a998d3095112ab8e026d4",
+ "wprime_display_sha256": "37eb41dabfa2f741d323881c868a4689b8006bbec04a2876ea6694cb922cc0a5",
  "wprime_launch_date": "2026-11-16"
 }
