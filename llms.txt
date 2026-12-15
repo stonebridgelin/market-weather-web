@@ -1,26 +1,17 @@
-# 市场天气前瞻记录（market-weather-web）
+# 市场天气前瞻记录
 
-> 个人研究项目：每个美股交易日转述前瞻记录器已记录的数据，并显示两级预警——红灯 主预警 W′（组成灯 L1、L2、L3、G2，G2 以"信用利差反弹"代替原 L4；L5 目前缺失，按可用灯计算）与黄灯 信用先行（G2 原始值）。
-> 两级组合（红灯＋黄灯）未通过预先登记的统计检验；W′ 尚无前瞻验证结论；亮灯描述当前风险状态，不表示即将下跌。
-> 本网站不含任何表现指标（命中率、预警后涨跌或回撤等），不构成投资建议。前瞻记录页只转述记录；行业页含一项限定资格的 SPY 未来 20 日波动候选预报，不是涨跌预测。
-
-最新记录日：2026-12-11；T0 = 2026-11-02；W′ 逐日记录自 2026-11-16 起生成；网页历史在 2026-11-25 之前展示按 W′ 规则的事后计算结果；W′ 的前瞻评价自 2026-11-25 起。
-
-## 入口
-- 文字摘要：https://stonebridgelin.github.io/market-weather-web/summary.md
-- 最新一日（结构化；wprime 对象为当日红灯、黄灯与层级）：https://stonebridgelin.github.io/market-weather-web/data/latest.json
-- 两级预警逐日（回测与逐日记录）：https://stonebridgelin.github.io/market-weather-web/data/wprime_display.json
-- 记录器全部记录日：https://stonebridgelin.github.io/market-weather-web/data/history.json
-- 字段说明（来源、类型、可空）：https://stonebridgelin.github.io/market-weather-web/data/schema.json
-- 生成信息：https://stonebridgelin.github.io/market-weather-web/data/build.json
-- 个股现状（结构化，观察，非预测）：https://stonebridgelin.github.io/market-weather-web/data/stocks.json
-
-## 怎么读
-- 角色：红灯 W′ = 至少两盏组成灯同时触发（组成灯涉及价格趋势、波动与信用）。黄灯 G2 = 信用利差从低位明显回升，表示信用环境在转差。二者都描述当前风险状态。
-- tier（层级）：red = 红灯；yellow = 黄灯；yellow_red_unknown = 黄灯亮而红灯不可判；none = 两灯均未亮；missing = 缺失。黄灯原始值在红灯亮时照常给出。
-- wprime_display.json 的 backtest_rows（source = backtest）为 2026-11-25 之前按 W′ 规则（四灯口径）以现有数据事后回算的结果，参数来自已观察历史，不代表当时的实际提示；rows 为 2026-11-25 起的逐日记录，commit 为当日已公开的存证承诺。
-- status 不是 computed 时（未计算、截止前未计算而封存、自检未通过），红灯与黄灯的值为 null，reason_text 写明原因；缺失不用前一日或回测值填补。
-- 值为 null 表示缺失，不是 0。W′ 暂不设解除规则。
-- "载荷记录值"来自记录器当日写入的载荷，可在公开仓库 https://github.com/stonebridgelin/market-weather-site 按原行哈希核对；载荷存在不等于已取得存证或已公开。
-- on_time_local 是本机台账写入时的本地预判，不在存证范围内，最终以正式评价为准。
-- 网站不判断最新记录日是否已是最近的交易日（节假日与非计划休市无法由网站确定）。
+- 最新记录日 2026-12-14。
+- 原始预警 W′ 亮起即显示红灯。其后连续 3 个交易日确认 W′ 未亮，第 3 日熄灭。缺失日显示不可判，连续计数重新开始。
+- 防闪烁维持规则用于减少短暂闪烁，不表示安全买回信号；延续期间当日原始 W′ 可能已未亮。
+- 自 2026-12-14 起采用本显示规则；此前红灯底色按同一规则推导。2026-11-25 之前基于事后回测，自 2026-11-25 起基于已封存逐日记录。原始 W′、逐日记录与存证均未修改。
+- 两级组合（红灯＋黄灯）未通过预先登记的统计检验；W′ 尚无前瞻验证结论；亮灯描述当前风险状态，不表示即将下跌。
+- 本网站不含任何表现指标（命中率、预警后涨跌或回撤等），不构成投资建议。前瞻记录页只转述记录；行业页含一项限定资格的 SPY 未来 20 日波动候选预报，不是涨跌预测。
+- 中文摘要：https://stonebridgelin.github.io/market-weather-web/summary.md
+- English：https://stonebridgelin.github.io/market-weather-web/llms-en.txt
+- https://stonebridgelin.github.io/market-weather-web/data/latest.json
+- https://stonebridgelin.github.io/market-weather-web/data/wprime_display.json
+- https://stonebridgelin.github.io/market-weather-web/data/history.json
+- https://stonebridgelin.github.io/market-weather-web/data/schema.json
+- https://stonebridgelin.github.io/market-weather-web/data/build.json
+- https://stonebridgelin.github.io/market-weather-web/data/sectors.json
+- https://stonebridgelin.github.io/market-weather-web/data/stocks.json
