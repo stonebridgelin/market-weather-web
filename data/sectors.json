@@ -24,9 +24,9 @@
   "vol_now_22d": 0.2655
  },
  "market": {
-  "credit_date": "2026-12-11",
-  "hy_oas": 3.76,
-  "ig_oas": 0.97,
+  "credit_date": "2026-12-14",
+  "hy_oas": 3.8,
+  "ig_oas": 0.99,
   "sectors_above_ma200": 3,
   "sectors_above_ma50": 0,
   "sectors_total": 9,
@@ -39,7 +39,7 @@
  "model_version": "wx2_20261024_01",
  "reason": null,
  "schema": "mw-sectors/1",
- "source_sha256": "ad25b4b6fb0ec79aeb539933b6108d50406de1cc38c4448e36a42bf502caede3",
+ "source_sha256": "8cfdf14eba9c0d3cc345a1a61bc22ffb1be4c96ea273d951fa7f31c894bbe889",
  "units": [
   {
    "above_ma200": false,
