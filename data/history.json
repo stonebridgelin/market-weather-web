@@ -2176,7 +2176,75 @@
     }
    ],
    "spx_close": 6974.080078125
+  },
+  {
+   "L1": 1,
+   "L2": 0,
+   "L3": 1,
+   "L4": 1,
+   "L5": null,
+   "PU": 1,
+   "PU_B": 1,
+   "S1": 1,
+   "SM1_counter": 0,
+   "SM1_event": "",
+   "SM1_state": 1,
+   "SM2_counter": 0,
+   "SM2_event": "",
+   "SM2_state": 1,
+   "SM3_counter": 0,
+   "SM3_event": "",
+   "SM3_state": 1,
+   "SM4_angles": [
+    "0",
+    "0",
+    "-",
+    "-",
+    "0"
+   ],
+   "SM4_counter": 0,
+   "SM4_event": "",
+   "SM4_n_available": 3,
+   "SM4_n_good": 0,
+   "SM4_state": 1,
+   "W": 1,
+   "W3": 1,
+   "chain_line": 33,
+   "clock_freeze": "ok",
+   "clock_start": "ok",
+   "date": "2026-12-17",
+   "is_backfill": false,
+   "ledger_pending": false,
+   "links": {
+    "clock": "https://github.com/stonebridgelin/market-weather-site/tree/main/attest/clock/2026-12-17",
+    "day_list": "https://github.com/stonebridgelin/market-weather-site/blob/main/attest/day_list.csv",
+    "payload": "https://github.com/stonebridgelin/market-weather-site/blob/main/attest/rwarn_forward_payloads.jsonl#L33",
+    "tsa": "https://github.com/stonebridgelin/market-weather-site/tree/main/attest/tsa/2026-12-17"
+   },
+   "mr_A": 2,
+   "mr_A_status": "ok",
+   "mr_B": 2,
+   "mr_B_status": "ok",
+   "mr_status": "ok",
+   "n_available": 4,
+   "n_lit": 3,
+   "obs_oas": "2026-12-16",
+   "obs_spx": "2026-12-17",
+   "obs_vix": "2026-12-17",
+   "on_time_local": true,
+   "payload_hash": "cc6bd31ecfc8f7061d3361c14212f011637d8be48a6ae995f4d6f97bec0c00f2",
+   "receipts": [
+    {
+     "conservative_time": "2026-12-17T23:05:18.000000+00:00",
+     "evidence": "ok",
+     "gen_time": "2026-12-17T23:05:17.000000+00:00",
+     "tsa": "globalsign",
+     "tsr_file": "tsa/2026-12-17/globalsign_1.tsr",
+     "valid": "True"
+    }
+   ],
+   "spx_close": 7196.60009765625
   }
  ],
- "version": "cd4d521a204595ffeb50972db30b33be7548b277657d868e0120378a2273010d"
+ "version": "205b6d536d776f74ebb81f8fa38e402f791676a923d910648f507d707a2921b8"
 }
