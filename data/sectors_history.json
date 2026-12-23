@@ -1,9 +1,9 @@
 {
  "as_of": "2026-12-21",
  "available": true,
- "latest_sha256": "cc3aef4591c37d0513caa3b84585c82cba593061de2de5a8e3098f6285b124e6",
+ "latest_sha256": "b81c060379332e4375e20f7e152510d01e0f240f0fb6465fec51582005c10d33",
  "schema": "mw-sectors-history/1",
- "source_sha256": "03b317697c90a7444140164a38c2f5779ff3f5362176995b110a24ce17c8f66f",
+ "source_sha256": "d123e27804d9a2f37aaec511f871db9fe1c3af26efeb1d60413256a0dc706c2a",
  "units": {
   "IWM": [
    {
