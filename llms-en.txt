@@ -1,6 +1,6 @@
 # Market Weather
 
-- Latest record date: 2026-12-22.
+- Latest record date: 2026-12-23.
 - Raw warning W′ turns the displayed red light on. The light turns off on the third consecutive trading day with W′ confirmed off. If W′ is missing, the display is unknown that day and the count resets.
 - The anti-flicker rule reduces brief changes and does not signal that it is safe to buy back. Raw W′ can already be off while the displayed red light stays on.
 - This display rule applies from 2026-12-14. Earlier shading uses the same rule, based on retrospective backtests before 2026-11-25 and sealed daily records from 2026-11-25 onward. Raw W′, the daily records and attestations remain unchanged.
