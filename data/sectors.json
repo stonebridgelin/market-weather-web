@@ -39,7 +39,7 @@
  "model_version": "wx2_20261024_01",
  "reason": null,
  "schema": "mw-sectors/1",
- "source_sha256": "02305d8ab13634f73f7be97b1fb2d318c306804a7254e3b8a425b24d00d4d2eb",
+ "source_sha256": "153984012b82c5a0b7e81726e3ddc9174fac5554831375618e14902619c79b1a",
  "units": [
   {
    "above_ma200": true,
