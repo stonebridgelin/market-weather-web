@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>The four lights are real. | Northline · Market Weather</title>
+<meta name="description" content="A companion to the Northline novels by Lin Stonebridge. See the latest reading and verify a daily record.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="The four lights are real.">
+<meta property="og:description" content="A companion to the Northline novels by Lin Stonebridge">
+<meta property="og:url" content="https://stonebridgelin.github.io/market-weather-web/four-lights/">
+<style>
+:root{color-scheme:light dark;--bg:#e9ecf0;--panel:#f5f7f9;--ink:#1f262f;--muted:#535d69;--accent:#34509f;--line:#cbd1db;--lit:#b0302f}
+@media(prefers-color-scheme:dark){:root{--bg:#111418;--panel:#191d23;--ink:#dce1e7;--muted:#adb6c2;--accent:#a3b6ee;--line:#363d48;--lit:#ea7b74}}
+body{background:var(--bg);color:var(--ink);font:1rem/1.6 system-ui,sans-serif;margin:0}
+main{max-width:42rem;margin:auto;padding:clamp(1.25rem,5vw,4rem) 1.2rem 4rem}
+header>small{font-weight:650;color:var(--accent);letter-spacing:.045em}
+h1,h2{line-height:1.12;letter-spacing:-.035em;text-wrap:balance}
+h1{font-size:clamp(2.5rem,8vw,4rem);margin:.4em 0}
+h2{font-size:1.45rem;margin:0 0 .75em}
+header p{font-size:1.1rem}
+header strong{display:block;border-left:3px solid var(--accent);padding-left:.8rem;font-size:.95rem}
+section{margin-top:2rem;border-top:1px solid var(--line);padding-top:1.6rem}
+section:first-of-type{background:var(--panel);padding:1.25rem;border:0;border-radius:18px;box-shadow:0 12px 30px -22px #18223466}
+a{color:var(--accent);display:block;padding:.65rem 0;font-weight:600;text-underline-offset:.2em}
+p:last-child{margin-bottom:0}
+#lights{display:grid;grid-template-columns:repeat(4,1fr);gap:.3rem;margin:1rem 0;text-align:center;font-size:.85rem}
+#lights span{display:grid;justify-items:center;color:var(--muted)}
+#lights span:before{content:"";width:.9rem;height:.9rem;border:2px solid var(--line);border-radius:50%;margin-bottom:.35rem}
+#lights .on:before{background:var(--lit);border-color:var(--lit)}
+#lights .unknown:before{border-style:dashed}
+#reading{font-variant-numeric:tabular-nums}
+</style>
+</head>
+<body>
+<main>
+<header>
+<small>A companion to the Northline novels by Lin Stonebridge</small>
+<h1>The four lights are real.</h1>
+<p>In the novels, Ethan builds a small board of market warning lights and timestamps every reading so he can't rewrite it later. This is its working counterpart. It runs after every US trading day.</p>
+<strong>Measures pressure. Does not predict. Not financial advice.</strong>
+</header>
+<section>
+<h2>Latest reading</h2>
+<div id="reading" aria-live="polite"><a href="../?lang=en#/today">Open the live board</a></div>
+</section>
+<section>
+<h2>The board in the novels (v1)</h2>
+<p><b>Trend</b> — on when the S&amp;P 500 closes below its 200-day average.</p>
+<p><b>Volatility</b> — on when the VIX closes at 25 or higher, or jumps 20% or more in one day to at least 20.</p>
+<p><b>Realized swing</b> — on when downside volatility over the past 20 sessions reaches 20%, annualized.</p>
+<p><b>Credit spread (T-1)</b> — on when the US high-yield credit spread is 5.0% or wider. It uses the previous trading day's figure. If that figure can't be fetched, the light shows UNKNOWN.</p>
+<p>None or one light on: CLEAR. Two or more: RED. RED means pressure is elevated. It is not a forecast.</p>
+</section>
+<section>
+<h2>The board running today</h2>
+<p>The live site uses its own research rules, separate from Ethan's simplified board. It also has four lights, and two trigger the warning.</p>
+<p><b>L1 Trend:</b> the same rule as the novels.</p>
+<p><b>L2 Volatility:</b> the VIX against its own recent range, not a fixed 25.</p>
+<p><b>L3 Realized volatility:</b> recent swings against the past year's.</p>
+<p><b>G2 Credit:</b> a sharp rebound in credit spreads from a low, not a fixed 5%.</p>
+<p>So today's readings can differ from what the v1 rules would show.</p>
+</section>
+<section>
+<h2>Check it yourself</h2>
+<p>Each day's record is hashed with SHA-256 and timestamped by an independent authority. If a past record were changed, the hash would no longer match.</p>
+<a href="../?lang=en#/today">Open the live board</a>
+<a href="../?lang=en#/verify">Verify a record</a>
+<a href="https://github.com/stonebridgelin/market-weather-site">Public daily records on GitHub</a>
+</section>
+<section>
+<h2>What the data covers</h2>
+<p>Public history on this site starts in 2024. It does not include the 2017–2023 readings in the novels.</p>
+<p>Readings before November 25, 2026 were calculated afterwards from historical data. Later readings were recorded day by day.</p>
+</section>
+</main>
+<script>
+async function read(name) {
+  const response = await fetch('../data/' + name + '.json', {credentials:'omit', cache:'no-store'})
+  if (!response.ok) throw Error()
+  return response.json()
+}
+Promise.all([read('latest'), read('wprime_display')]).then(([latest, display]) => {
+  const row = latest.row, last = display.rows.at(-1)
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(row.date) || row.date !== last?.date || latest.version !== display.version) return
+  const lights = document.createElement('div')
+  lights.id = 'lights'
+  const values = [row.L1, row.L2, row.L3, last.g2]
+  values.forEach((value, i) => {
+    const lamp = document.createElement('span')
+    const state = value === 1 ? 'On' : value === 0 ? 'Off' : 'Unknown'
+    lamp.className = state.toLowerCase()
+    lamp.textContent = ['L1','L2','L3','G2'][i] + ' ' + state
+    lights.append(lamp)
+  })
+  const status = document.createElement('strong')
+  const count = values.every(v => v === 0 || v === 1) ? values.filter(v => v === 1).length : 'Unknown'
+  status.textContent = (last.red_display === 1 ? 'RED' : last.red_display === 0 ? 'CLEAR' : 'UNKNOWN') + ' · Lights on: ' + count
+  const reading = document.getElementById('reading')
+  reading.replaceChildren(row.date, lights, status)
+  if (last.red_display === 1 && last.w_prime === 0) {
+    const note = document.createElement('p')
+    note.textContent = 'Fewer than two lights are on now. The warning clears after three consecutive clear readings.'
+    reading.append(note)
+  }
+}).catch(() => {})
+</script>
+</body>
+</html>

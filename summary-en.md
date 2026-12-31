@@ -1,11 +1,11 @@
-# Market Weather · 2026-12-29
+# Market Weather · 2026-12-30
 
 - Displayed red light: off. Raw warning W′ today: off. Yellow light G2: off.
 - Component lights on: 1. Available: 4.
-- Original payload line 40 SHA-256: 5c2f15200a8861f0347acdf64c4367fed8331a36e49ea2a1e67abbe487a50e15.
-- Sectors above their 50-day average: 6 of 9. Above their 200-day average: 6 of 9.
-- The SPY candidate volatility forecast is unavailable for this record.
-- Stocks with records: 101 of 101. Above the 50-day average: 51. Above the 200-day average: 64.
+- Original payload line 41 SHA-256: b8b460a24b941a4cf18263cb6c647a3d466bfe01a82671acc6da83c1fd81ecd5.
+- Sectors above their 50-day average: 3 of 9. Above their 200-day average: 5 of 9.
+- SPY candidate forecast of annualized volatility for the next 20 trading days: 14.1% for the record dated 2026-12-30. The test used an observed holdout period.
+- Stocks with records: 101 of 101. Above the 50-day average: 45. Above the 200-day average: 63.
 - Raw warning W′ turns the displayed red light on. The light turns off on the third consecutive trading day with W′ confirmed off. If W′ is missing, the display is unknown that day and the count resets.
 - The anti-flicker rule reduces brief changes and does not indicate when to buy back. Raw W′ can already be off while the displayed red light stays on.
 - This display rule applies from 2026-12-14. Earlier shading uses the same rule, based on retrospective backtests before 2026-11-25 and sealed daily records from 2026-11-25 onward. Raw W′, the daily records and attestations remain unchanged.

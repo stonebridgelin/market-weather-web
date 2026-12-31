@@ -2,35 +2,35 @@
  "T0": "2026-11-02",
  "contract": "t03-contract-1",
  "display_rebase_sha256": "ba5e274c42a94f8813894a5a789b9c673cf64669b97f09600f05f908ab69baef",
- "frontend_sha256": "1a5de07dd9a4f3599ec394e0fe438f6557e214f0debd79593d6558e47bea1287",
- "generated_at_et": "2026-12-30T12:10:52-05:00",
- "generator_sha256": "487fc6f83b216bc81aa6d1a71258ddd5b5b7e5f162db465414b4410feaa7ef7f",
+ "frontend_sha256": "035012d07defd302aea1b1770c0f882c04328153148b351baed0b722029d51d1",
+ "generated_at_et": "2026-12-30T22:27:57-05:00",
+ "generator_sha256": "678d7eb6255838fd67d19a1c153230ff3fa68a34b5c1d8b609510d2c9d2935bc",
  "input_fingerprint": {
   "ledger": [
-   4825,
-   "e0224d5e2bdc05a9b7ad30df37720998314fff14e90112d29dc96a7a125b3673"
+   4940,
+   "92a74882d4a1a2a59acc81985319b74a99c2dc8ad29ca44c02a1fb4d9454a020"
   ],
   "params": [
    4047,
    "7c20cbfdaf06cbf1ebf5f2dbd8775daf9fbe4b7d2bf3a5ebdb3d16f33a369485"
   ],
   "payloads": [
-   136972,
-   "be4d5d6b443d8661a71806d323c6ea525f0e94b94c4c606fdfb90b797519eefe"
+   140581,
+   "f3a608280e1617f7b3ceb6386e395f5dae220d7fcc51a4a7813efa1961d7bdb5"
   ],
   "receipts": [
-   13443,
-   "ccb31f18749f9b5c1f4537d773186530a36b6ea6bd8a32120c1ce68327f721bb"
+   13776,
+   "cf7c725319504d0e639448bbbdc7932ea2671c39f86ec40e07bbe872c4803f67"
   ]
  },
- "last_payload_hash": "5c2f15200a8861f0347acdf64c4367fed8331a36e49ea2a1e67abbe487a50e15",
- "latest_record_date": "2026-12-29",
- "ledger_rows_published": 40,
- "payload_lines": 40,
+ "last_payload_hash": "b8b460a24b941a4cf18263cb6c647a3d466bfe01a82671acc6da83c1fd81ecd5",
+ "latest_record_date": "2026-12-30",
+ "ledger_rows_published": 41,
+ "payload_lines": 41,
  "phase": "not_before_T0",
- "prefix_end_date": "2026-12-29",
+ "prefix_end_date": "2026-12-30",
  "trend_display": true,
- "version": "85e014f39c7b9c66fc7fe2e69401cc909153781713b16f6e91339c9c4aebca10",
- "wprime_display_sha256": "e34c1ecf8476bca2726950f397e0335df9a371a18bf749d4a5956d1f07214640",
+ "version": "4c51ff1c41163bb8b57081dc21459e51511c8291663123d0395170832cd0636d",
+ "wprime_display_sha256": "892ec122099a9b901c5e19c1b2320bc09355231a738d4399604d38f600f7415d",
  "wprime_launch_date": "2026-11-16"
 }

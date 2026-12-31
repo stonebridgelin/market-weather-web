@@ -3759,8 +3759,13 @@
    "date": "2026-12-29",
    "r": 0,
    "source": "forward"
+  },
+  {
+   "date": "2026-12-30",
+   "r": 0,
+   "source": "forward"
   }
  ],
  "schema": "mw-trend-r/1",
- "version": "85e014f39c7b9c66fc7fe2e69401cc909153781713b16f6e91339c9c4aebca10"
+ "version": "4c51ff1c41163bb8b57081dc21459e51511c8291663123d0395170832cd0636d"
 }
