@@ -29,8 +29,8 @@
  },
  "market": {
   "credit_date": "2026-12-29",
-  "hy_oas": 3.52,
-  "ig_oas": 0.96,
+  "hy_oas": null,
+  "ig_oas": null,
   "sectors_above_ma200": 5,
   "sectors_above_ma50": 3,
   "sectors_total": 9,

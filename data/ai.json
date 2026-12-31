@@ -20,7 +20,7 @@
     },
     {
      "direction": "持平",
-     "text": "高收益利差3.51%（观测日12月29日），前值3.52%。较60日低点反弹从16.2%到15.8%，接近解除该项；20日涨幅从-4.3%到-2.5%。黄灯仍灭。[系统]",
+     "text": "高收益利差（数值不公开）（观测日12月29日），前值（数值不公开）。较60日低点反弹从（数值不公开）到（数值不公开），接近解除该项；20日涨幅从（数值不公开）到（数值不公开）。黄灯仍灭。[系统]",
      "topic": "信用"
     },
     {
@@ -175,7 +175,7 @@
      "changes[1].topic": "Volatility",
      "changes[2].text": "The 10-year US Treasury yield was about 5.06% on December 30, and recorded at about 5.07% on the 29th. The 2-year yield was about 4.87% on both days. Most reports show January rate hike pricing remains around 85%, similar to the 29th. [网上][上次总结]",
      "changes[2].topic": "Interest Rates",
-     "changes[3].text": "High-yield spread was 3.51% (observation date December 29), compared to the previous value of 3.52%. The rebound from the 60-day low decreased from 16.2% to 15.8%, close to clearing this item; the 20-day gain went from -4.3% to -2.5%. The yellow light remains off. [系统]",
+     "changes[3].text": "High-yield spread was (value not disclosed) (observation date December 29), compared to the previous value of (value not disclosed). The rebound from the 60-day low decreased from (value not disclosed) to (value not disclosed), close to clearing this item; the 20-day gain went from (value not disclosed) to (value not disclosed). The yellow light remains off. [系统]",
      "changes[3].topic": "Credit",
      "changes[4].text": "Market breadth was not recorded in the previous summary. On December 30, for the S&P 500, 67 stocks rose and 431 fell, with NYSE decliners exceeding advancers by more than 3 times. Separately, the NYSE ratio on the 29th was found to be 1.53 to 1. [网上]",
      "changes[4].topic": "Breadth",
@@ -215,7 +215,7 @@
      "observations[4].text": "After the release of the December meeting minutes, is the market pricing for a 25 basis point rate hike in January higher or lower than the approximately 85% on December 29? [网上]",
      "one_line": "December 30 worsened compared to December 29: S&P fell 0.84%, further below the 200-day moving average, with broad-based declines; red and yellow lights remained off. [系统][网上]",
      "prev_ai.one_line": "December 29 was slightly worse than the 28th: the S&P closed slightly back below the 200-day moving average, tech stocks weakened, and U.S. Treasury yields rose; the red light and yellow light remain off.",
-     "risk_view.reasons[0]": "On December 30, both the red and yellow lights were off. Only one light (L1) of W′ was lit, falling short of two. VIX was 16.82, below the 80th percentile of 21.01. High-yield spread was 3.51% (observation date December 29), not widening. [系统]",
+     "risk_view.reasons[0]": "On December 30, both the red and yellow lights were off. Only one light (L1) of W′ was lit, falling short of two. VIX was 16.82, below the 80th percentile of 21.01. High-yield spread was (value not disclosed) (observation date December 29), not widening. [系统]",
      "risk_view.reasons[1]": "The weaker side is intensifying: S&P is 0.95% below the 200-day moving average, small-cap ETF is 5.9% lower, and semiconductor ETF is 17.3% lower. On that day, 67 S&P component stocks rose and 431 fell. [系统][网上]",
      "risk_view.reasons[2]": "The 10-year US Treasury yield remained above 5% on December 30, and meeting minutes showed most officials favored continued rate hikes. Such pressures are not directly factored into the system's lights. [网上][推测]",
      "risk_view.wrong_if[0]": "If the VIX breaks above the day's 80th percentile while the S&P remains below the 200-day moving average, W′ will reach two lights, making \"neutral\" look optimistic. [推测]",
@@ -264,7 +264,7 @@
      "changes[1].topic": "Volatilité",
      "changes[2].text": "Le rendement des bons du Trésor américain à 10 ans s'élevait à environ 5.06 % le 30 décembre, contre environ 5.07 % enregistré le 29. Celui à 2 ans était d'environ 4.87 % les deux jours. La plupart des reportings indiquent que la valorisation d'une hausse des taux en janvier reste à environ 85 %, ce qui est proche du 29. [网上][上次总结]",
      "changes[2].topic": "Taux d'intérêt",
-     "changes[3].text": "Le spread des obligations à hauts rendements était de 3.51 % (date d'observation : 29 décembre), contre une valeur précédente de 3.52 %. Le rebond par rapport au point bas sur 60 jours est passé de 16.2 % à 15.8 %, se rapprochant de la levée de cet indicateur ; la hausse sur 20 jours est passée de -4.3 % à -2.5 %. Le voyant jaune est toujours éteint. [系统]",
+     "changes[3].text": "Le spread des obligations à hauts rendements était de (valeur non publiée) (date d'observation : 29 décembre), contre une valeur précédente de (valeur non publiée). Le rebond par rapport au point bas sur 60 jours est passé de (valeur non publiée) à (valeur non publiée), se rapprochant de la levée de cet indicateur ; la hausse sur 20 jours est passée de (valeur non publiée) à (valeur non publiée). Le voyant jaune est toujours éteint. [系统]",
      "changes[3].topic": "Crédit",
      "changes[4].text": "La largeur du marché n'a pas été enregistrée lors du dernier récapitulatif. Le 30 décembre, le S&P a affiché 67 hausses pour 431 baisses, et le nombre de titres en baisse à la Bourse de New York (NYSE) a dépassé plus de 3 fois celui des titres en hausse. Par ailleurs, il a été constaté que ce ratio était de 1.53 pour 1 le 29 pour le NYSE. [网上]",
      "changes[4].topic": "Ampleur",
@@ -304,7 +304,7 @@
      "observations[4].text": "Après la publication du compte rendu de la réunion de décembre, la valorisation de marché pour une hausse de taux de 25 points de base en janvier est-elle supérieure ou inférieure à celle d'environ 85 % du 29 décembre ? [网上]",
      "one_line": "Détérioration du 30 décembre par rapport au 29 : le S&P en baisse de 0.84 %, creusant son écart sous la moyenne mobile à 200 jours, avec une baisse généralisée ; les voyants rouge et jaune restent éteints.[系统][网上]",
      "prev_ai.one_line": "29 décembre légèrement moins bon que le 28 : le S&P a clôturé en légère baisse sous la moyenne mobile à 200 jours, les valeurs technologiques se sont affaiblies, et les rendements obligataires américains ont augmenté ; le voyant rouge et le voyant jaune restent éteints.",
-     "risk_view.reasons[0]": "Le 30 décembre, les voyants rouge et jaune sont tous deux éteints. W′ n'allume que L1 (un seul voyant), ce qui n'atteint pas deux. Le VIX est à 16.82, inférieur au seuil du 80e percentile de 21.01. Le spread des obligations à haut rendement est de 3.51 % (jour d'observation le 29 décembre), sans élargissement.[系统]",
+     "risk_view.reasons[0]": "Le 30 décembre, les voyants rouge et jaune sont tous deux éteints. W′ n'allume que L1 (un seul voyant), ce qui n'atteint pas deux. Le VIX est à 16.82, inférieur au seuil du 80e percentile de 21.01. Le spread des obligations à haut rendement est de (valeur non publiée) (jour d'observation le 29 décembre), sans élargissement.[系统]",
      "risk_view.reasons[1]": "Le côté plus faible s'alourdit : le S&P est de 0.95 % sous la moyenne mobile à 200 jours, l'ETF des petites capitalisations est de 5.9 % en dessous, et l'ETF des semi-conducteurs de 17.3 %. Ce jour-là, 67 actions composant le S&P ont progressé et 431 ont reculé.[系统][网上]",
      "risk_view.reasons[2]": "Le rendement des bons du Trésor américain à 10 ans est resté au-dessus de 5 % le 30 décembre, et le compte rendu de réunion a montré que la majorité des responsables penchaient pour de nouvelles hausses de taux. Ce type de pression ne se reflète pas directement dans les voyants du système.[网上][推测]",
      "risk_view.wrong_if[0]": "Si le VIX dépasse le 80e percentile du jour, tandis que le S&P reste sous la moyenne mobile à 200 jours, W′ atteindra deux voyants, ce qui rendrait l'évaluation « neutre » trop optimiste.[推测]",
@@ -353,7 +353,7 @@
      "changes[1].topic": "ボラティリティ",
      "changes[2].text": "10年債利回りは12月30日が約5.06%、29日の記録は約5.07%であった。2年債は両日とも約4.87%である。1月の利上げ織り込みは大部分の報道で依然として約85%であり、29日と同水準である。[网上][上次总结]",
      "changes[2].topic": "金利",
-     "changes[3].text": "ハイイールドスプレッドは3.51%（観測日12月29日）、前値は3.52%であった。60日安値からの反発は16.2%から15.8%へと縮小し、同項目の解除に近づいている。20日の上昇率は-4.3%から-2.5%になった。黄ランプは依然として消灯している。[系统]",
+     "changes[3].text": "ハイイールドスプレッドは（数値非公開）（観測日12月29日）、前値は（数値非公開）であった。60日安値からの反発は（数値非公開）から（数値非公開）へと縮小し、同項目の解除に近づいている。20日の上昇率は（数値非公開）から（数値非公開）になった。黄ランプは依然として消灯している。[系统]",
      "changes[3].topic": "クレジット",
      "changes[4].text": "前回のまとめでは市場の幅は記録されていない。12月30日のS&Pは67銘柄上昇、431銘柄下落であり、NYSEの下落銘柄数は上昇銘柄数の3倍を超えた。また、29日のNYSEにおける同比率は1.53対1であったことが確認されている。[网上]",
      "changes[4].topic": "市場の幅",
@@ -393,7 +393,7 @@
      "observations[4].text": "12月開催のFOMC議事要旨公表後、1月の25bp利上げに対する市場の織り込みは12月29日の約85%より高いか、あるいは低いか。[网上]",
      "one_line": "12月30日は29日比で悪化：S&Pは0.84%下落し、200日均線をさらに下回り、下落の幅が広い；赤ランプ、黄ランプは依然として消灯。[系统][网上]",
      "prev_ai.one_line": "12月29日は28日比でやや軟調：S&P終値は小幅に下落して200日移動平均線を下回り、ハイテク株が弱含み、米国債利回りが上昇。赤ランプ、黄ランプは引き続き消灯。",
-     "risk_view.reasons[0]": "12月30日は赤ランプ、黄ランプともに消灯。W′はL1の1つのみ点灯し、2つには達していない。VIXは16.82で、80パーセンタイル値の21.01を下回っている。ハイイールド・スプレッドは3.51%（観測日12月29日）で、拡大していない。[系统]",
+     "risk_view.reasons[0]": "12月30日は赤ランプ、黄ランプともに消灯。W′はL1の1つのみ点灯し、2つには達していない。VIXは16.82で、80パーセンタイル値の21.01を下回っている。ハイイールド・スプレッドは（数値非公開）（観測日12月29日）で、拡大していない。[系统]",
      "risk_view.reasons[1]": "弱含みの側面が強まっている：S&Pは200日均線を0.95%下回り、小型株ETFは5.9%下回り、半導体ETFは17.3%下回っている。当日はS&P構成銘柄のうち67銘柄が上昇、431銘柄が下落。[系统][网上]",
      "risk_view.reasons[2]": "10年債利回りは12月30日時点でも5%超にあり、議事要旨では過半数の当局者が追加利上げ継続に傾いていたことが示された。こうした圧力はシステムのランプに直接反映されない。[网上][推测]",
      "risk_view.wrong_if[0]": "もしVIXが当日の80パーセンタイル値を上抜けし、同時にS&Pが依然として200日均線を下回っていれば、W′は2つ点灯することになり、「中立」では楽観的すぎる。[推测]",
@@ -554,7 +554,7 @@
     "risk_view": {
      "level": "中性",
      "reasons": [
-      "12月29日红灯、黄灯都灭。W′只亮L1一盏，未到两盏的触发条件。VIX 15.55，低于80%分位21.01；高收益利差3.52%（观测日12月28日），没有走阔。[系统]",
+      "12月29日红灯、黄灯都灭。W′只亮L1一盏，未到两盏的触发条件。VIX 15.55，低于80%分位21.01；高收益利差（数值不公开）（观测日12月28日），没有走阔。[系统]",
       "偏弱的一面：12月29日标普低于200日线0.07%。半导体ETF低于200日线16.0%，小盘股ETF低于200日线4.4%。[系统]",
       "利率是另一项压力：12月29日7年期美债拍卖需求偏弱，投标倍数为2021年12月以来最低。[网上] 这类压力不直接计入系统的灯。[推测]"
      ],
@@ -570,7 +570,7 @@
    "risk_view": {
     "level": "中性",
     "reasons": [
-     "12月30日红灯、黄灯都灭。W′只亮L1一盏，未到两盏。VIX 16.82，低于80%分位21.01。高收益利差3.51%（观测日12月29日），没有走阔。[系统]",
+     "12月30日红灯、黄灯都灭。W′只亮L1一盏，未到两盏。VIX 16.82，低于80%分位21.01。高收益利差（数值不公开）（观测日12月29日），没有走阔。[系统]",
      "偏弱的一面在加重：标普低于200日线0.95%，小盘股ETF低5.9%，半导体ETF低17.3%。当天67只标普成分股上涨，431只下跌。[系统][网上]",
      "10年期美债收益率12月30日仍在5%以上，会议纪要显示多数官员倾向继续加息。这类压力不直接计入系统的灯。[网上][推测]"
     ],
@@ -764,7 +764,7 @@
     },
     "note": "W′ 今天亮 1 盏，至少 2 盏才触发。",
     "oas_date": "2026-12-29",
-    "other": "SPX 1 日 -0.84%，5 日 +0.18%，20 日 -0.98%；相对 50 日均线 -0.75%；距 252 日高点 -6.2%；VIX 16.82；高收益利差 3.51%（前一日所用 3.52%）。",
+    "other": "SPX 1 日 -0.84%，5 日 +0.18%，20 日 -0.98%；相对 50 日均线 -0.75%；距 252 日高点 -6.2%；VIX 16.82。",
     "record_date": "2026-12-30",
     "sector_date": "2026-12-30",
     "thresholds": {
@@ -808,27 +808,27 @@
       [
        "G2",
        "利差较 60 日低点反弹",
-       "16.2%",
-       "15.8%",
-       "≥15%",
+       "—",
+       "满足",
+       "—",
        "满足",
        "接近解除"
       ],
       [
        "G2",
        "利差 20 日涨幅",
-       "-4.3%",
-       "-2.5%",
-       "≥7.5%",
+       "—",
+       "不满足",
+       "—",
        "不满足",
        "接近触发"
       ],
       [
        "G2",
        "利差距 10 日高点回落（百分点）",
-       "0.39",
-       "0.40",
-       "≤0.15",
+       "—",
+       "不满足",
+       "—",
        "不满足",
        "远离触发"
       ],
@@ -1148,7 +1148,7 @@
     },
     {
      "direction": "持平",
-     "text": "所用利差从3.53%到3.52%。[系统] 低点反弹16.5%→16.2%，“接近解除”；20日涨幅-6.4%→-4.3%，“接近触发”；高点回落0.38→0.39个百分点，“远离触发”。黄灯仍灭。[系统]",
+     "text": "所用利差从（数值不公开）到（数值不公开）。[系统] 低点反弹（数值不公开）→（数值不公开），“接近解除”；20日涨幅（数值不公开）→（数值不公开），“接近触发”；高点回落（数值不公开）→（数值不公开），“远离触发”。黄灯仍灭。[系统]",
      "topic": "信用（G2）"
     },
     {
@@ -1310,7 +1310,7 @@
      "changes[0].topic": "Index and 200-day moving average",
      "changes[1].text": "The VIX moved from 15.43 on December 28 to 15.55 on the 29th, with the 80th percentile at 21.01; L2 is off, labeled by the program as \"approaching trigger\". [系统] The short-to-long-term volatility ratio was 1.29 on both days, L3 is off, \"basically unchanged\". [系统]",
      "changes[1].topic": "Volatility",
-     "changes[2].text": "The underlying spread went from 3.53% to 3.52%. [系统] Rebound from low 16.5% -> 16.2%, \"approaching lifting\"; 20-day change -6.4% -> -4.3%, \"approaching trigger\"; pullback from high 0.38 -> 0.39 percentage points, \"moving away from trigger\". The yellow light remains off. [系统]",
+     "changes[2].text": "The underlying spread went from (value not disclosed) to (value not disclosed). [系统] Rebound from low (value not disclosed) -> (value not disclosed), \"approaching lifting\"; 20-day change (value not disclosed) -> (value not disclosed), \"approaching trigger\"; pullback from high (value not disclosed) -> (value not disclosed), \"moving away from trigger\". The yellow light remains off. [系统]",
      "changes[2].topic": "Credit (G2)",
      "changes[3].text": "On December 29, the 10-year US Treasury yield was approximately 5.07%, about 3 basis points higher than on the 28th. [网上] The US Dollar Index rose by about 0.35% to approximately 106.77. [网上] The 2-year yield was about 4.87% on the 29th, with the previous day's figure not recorded last time. [网上]",
      "changes[3].topic": "Interest Rates and US Dollar",
@@ -1347,7 +1347,7 @@
      "gaps[8]": "No Federal Reserve official speeches or S&P 500 company earnings reports were scheduled for December 29.[网上]",
      "gaps[9]": "It has not been verified whether Micron was the large company with the largest decline of the day; it is mentioned here simply as a heavily watched large-cap stock that fell significantly.",
      "one_line": "December 29 was slightly worse than December 28: the S&P closed slightly below the 200-day moving average, tech stocks weakened, and U.S. Treasury yields moved higher; the red light and yellow light remain off.",
-     "risk_view.reasons[0]": "On December 29, both the red light and yellow light are off. W′ only has L1 lit, which does not reach the trigger condition of two lights. VIX is at 15.55, lower than the 80th percentile of 21.01; high-yield spread is 3.52% (observation date December 28), showing no widening. [系统]",
+     "risk_view.reasons[0]": "On December 29, both the red light and yellow light are off. W′ only has L1 lit, which does not reach the trigger condition of two lights. VIX is at 15.55, lower than the 80th percentile of 21.01; high-yield spread is (value not disclosed) (observation date December 28), showing no widening. [系统]",
      "risk_view.reasons[1]": "The weaker side: on December 29, the S&P was 0.07% below the 200-day moving average. The semiconductor ETF was 16.0% below the 200-day moving average, and the small-cap ETF was 4.4% below the 200-day moving average. [系统]",
      "risk_view.reasons[2]": "Interest rates are another source of pressure: on December 29, demand for the 7-year U.S. Treasury auction was weak, with the bid-to-cover ratio reaching its lowest since December 2021. [网上] Such pressures are not directly factored into the system's lights. [推测]",
      "risk_view.wrong_if[0]": "If the VIX rises above the 80th percentile (21.01 on December 29) while the S&P remains below the 200-day moving average, W′ will reach two lights, and \"neutral\" would be overly optimistic. [推测]",
@@ -1392,7 +1392,7 @@
      "changes[0].topic": "Indices et moyenne mobile à 200 jours",
      "changes[1].text": "Le VIX est passé de 15.43 le 28 décembre à 15.55 le 29 décembre, le percentile à 80 % étant de 21.01 dans les deux cas ; le L2 est éteint, le programme est étiqueté comme \"proche du déclenchement\". [系统] Le ratio de volatilité court/long terme est de 1.29 les deux jours, le L3 est éteint, \"essentiellement inchangé\". [系统]",
      "changes[1].topic": "Volatilité",
-     "changes[2].text": "L'écart de taux utilisé est passé de 3.53 % à 3.52 %. [系统] Rebond par rapport au point bas de 16.5 % à 16.2 %, \"proche de la levée\" ; variation sur 20 jours de -6.4 % à -4.3 %, \"proche du déclenchement\" ; recul par rapport au point haut de 0.38 à 0.39 point de pourcentage, \"éloigné du déclenchement\". Le voyant jaune reste éteint. [系统]",
+     "changes[2].text": "L'écart de taux utilisé est passé de (valeur non publiée) à (valeur non publiée). [系统] Rebond par rapport au point bas de (valeur non publiée) à (valeur non publiée), \"proche de la levée\" ; variation sur 20 jours de (valeur non publiée) à (valeur non publiée), \"proche du déclenchement\" ; recul par rapport au point haut de (valeur non publiée) à (valeur non publiée), \"éloigné du déclenchement\". Le voyant jaune reste éteint. [系统]",
      "changes[2].topic": "Crédit (G2)",
      "changes[3].text": "Le 29 décembre, le rendement des bons du Trésor américain à 10 ans s'élevait à environ 5.07 %, soit environ 3 points de base de plus que le 28. [网上] L'indice du dollar a progressé d'environ 0.35 % pour s'établir à environ 106.77. [网上] Le 2 ans s'établissait à environ 4.87 % le 29, la valeur de la veille n'ayant pas été enregistrée la dernière fois. [网上]",
      "changes[3].topic": "Taux d'intérêt et dollar",
@@ -1429,7 +1429,7 @@
      "gaps[8]": "Aucune intervention de responsable de la Réserve fédérale n'est prévue le 29 décembre, et aucun rapport de résultats d'entreprise du S&P 500 n'est publié.[网上]",
      "gaps[9]": "Il n'a pas été vérifié si Micron a été la grande entreprise ayant enregistré la plus forte baisse de la journée ; elle est simplement mentionnée ici en tant que titre en forte baisse qui retient l'attention.",
      "one_line": "Le 29 décembre a été légèrement pire que le 28 : le S&P a clôturé en légère baisse sous la moyenne mobile à 200 jours, les valeurs technologiques ont faibli et les rendements des bons du Trésor américain ont augmenté ; le voyant rouge et le voyant jaune restent éteints.",
-     "risk_view.reasons[0]": "Le 29 décembre, le voyant rouge et le voyant jaune sont tous deux éteints. W′ ne n'allume que sur L1, n'atteignant pas le seuil de déclenchement de deux voyants. Le VIX est à 15.55, inférieur au seuil du 80e centile de 21.01 ; le spread du haut rendement est de 3.52 % (jour d'observation le 28 décembre), sans élargissement. [系统]",
+     "risk_view.reasons[0]": "Le 29 décembre, le voyant rouge et le voyant jaune sont tous deux éteints. W′ ne n'allume que sur L1, n'atteignant pas le seuil de déclenchement de deux voyants. Le VIX est à 15.55, inférieur au seuil du 80e centile de 21.01 ; le spread du haut rendement est de (valeur non publiée) (jour d'observation le 28 décembre), sans élargissement. [系统]",
      "risk_view.reasons[1]": "Le côté plus faible : le 29 décembre, le S&P était inférieur de 0.07 % à sa moyenne mobile à 200 jours. L'ETF des semi-conducteurs était inférieur de 16.0 % à sa moyenne mobile à 200 jours, et l'ETF des petites capitalisations était inférieur de 4.4 % à sa moyenne mobile à 200 jours. [系统]",
      "risk_view.reasons[2]": "Les taux constituent une autre source de pression : le 29 décembre, la demande lors de l'adjudication des bons du Trésor à 7 ans a été faible, avec un bid-to-cover ratio au plus bas depuis décembre 2021. [网上] Ce type de pression n'est pas directement pris en compte dans les voyants du système. [推测]",
      "risk_view.wrong_if[0]": "Si le VIX dépasse le 80e centile (21.01 le 29 décembre) alors que le S&P reste sous sa moyenne mobile à 200 jours, W′ atteindra deux voyants, et qualifier la situation de « neutre » serait faire preuve d'optimisme. [推测]",
@@ -1474,7 +1474,7 @@
      "changes[0].topic": "指数と200日移動平均線",
      "changes[1].text": "VIXは12月28日の15.43から29日の15.55となり、80パーセンタイルはいずれも21.01である。L2は消灯し、プログラムには「トリガー接近」と表示される。[系统] 短期・長期変動比は2日間とも1.29であり、L3は消灯し、「ほぼ不変」である。[系统]",
      "changes[1].topic": "ボラティリティ",
-     "changes[2].text": "使用スプレッドは3.53%から3.52%へ。[系统] 安値からの反発は16.5%→16.2%で「解除接近」、20日間の上昇率は-6.4%→-4.3%で「トリガー接近」、高値からの下落幅は0.38→0.39%ポイントで「トリガーから遠ざかる」。黄ランプは引き続き消灯。[系统]",
+     "changes[2].text": "使用スプレッドは（数値非公開）から（数値非公開）へ。[系统] 安値からの反発は（数値非公開）→（数値非公開）で「解除接近」、20日間の上昇率は（数値非公開）→（数値非公開）で「トリガー接近」、高値からの下落幅は（数値非公開）→（数値非公開）ポイントで「トリガーから遠ざかる」。黄ランプは引き続き消灯。[系统]",
      "changes[2].topic": "信用（G2）",
      "changes[3].text": "12月29日の10年債利回りは約5.07%で、28日より約3bp高い。[网上] 米ドル指数は約0.35%上昇し、約106.77となった。[网上] 2年債利回りは29日時点で約4.87%、前日の数値は前回未記録。[网上]",
      "changes[3].topic": "金利と米ドル",
@@ -1511,7 +1511,7 @@
      "gaps[8]": "12月29日はFRB高官の発言予定はなく、S&P 500企業の決算発表もない。[网上]",
      "gaps[9]": "マイクロンが当日最も下落幅の大きかった大企業であるかどうかは確認されていない；ここでは注目を集めた大幅下落銘柄として取り上げるのみである。",
      "one_line": "12月29日は28日と比べてやや悪化：S&P500の終値は小幅に下落して200日線の下に戻り、ハイテク株が弱含み、米国債利回りが上昇。赤ランプと黄ランプは依然として消灯。",
-     "risk_view.reasons[0]": "12月29日は赤ランプも黄ランプも消灯。W′はL1の1つのみが点灯し、2つのトリガー条件には達せず。VIXは15.55で、80パーセンタイル値の21.01を下回る。ハイイールド・スプレッドは3.52%（観測日12月28日）で、拡大せず。[系统]",
+     "risk_view.reasons[0]": "12月29日は赤ランプも黄ランプも消灯。W′はL1の1つのみが点灯し、2つのトリガー条件には達せず。VIXは15.55で、80パーセンタイル値の21.01を下回る。ハイイールド・スプレッドは（数値非公開）（観測日12月28日）で、拡大せず。[系统]",
      "risk_view.reasons[1]": "弱含みの側面：12月29日時点でS&P500は200日線を0.07%下回る。半導体ETFは200日線を16.0%下回り、小型株ETFは200日線を4.4%下回る。[系统]",
      "risk_view.reasons[2]": "金利はもう一つのプレッシャー要因：12月29日の7年債入札の需要は弱く、入札倍率は2021年12月以来の最低となった。[网上] この種のプレッシャーはシステムのランプに直接計上されない。[推测]",
      "risk_view.wrong_if[0]": "もしVIXが80パーセンタイル値（12月29日時点では21.01）を上抜けし、同時にS&P500が依然として200日線の下にある場合、W′は2つに達し、「中立」では楽観的すぎるということになる。[推测]",
@@ -1588,7 +1588,7 @@
    "risk_view": {
     "level": "中性",
     "reasons": [
-     "12月29日红灯、黄灯都灭。W′只亮L1一盏，未到两盏的触发条件。VIX 15.55，低于80%分位21.01；高收益利差3.52%（观测日12月28日），没有走阔。[系统]",
+     "12月29日红灯、黄灯都灭。W′只亮L1一盏，未到两盏的触发条件。VIX 15.55，低于80%分位21.01；高收益利差（数值不公开）（观测日12月28日），没有走阔。[系统]",
      "偏弱的一面：12月29日标普低于200日线0.07%。半导体ETF低于200日线16.0%，小盘股ETF低于200日线4.4%。[系统]",
      "利率是另一项压力：12月29日7年期美债拍卖需求偏弱，投标倍数为2021年12月以来最低。[网上] 这类压力不直接计入系统的灯。[推测]"
     ],
@@ -1781,7 +1781,7 @@
     },
     "note": "W′ 今天亮 1 盏，至少 2 盏才触发。",
     "oas_date": "2026-12-28",
-    "other": "SPX 1 日 -0.34%，5 日 +0.60%，20 日 +0.66%；相对 50 日均线 -0.01%；距 252 日高点 -5.4%；VIX 15.55；高收益利差 3.52%（前一日所用 3.53%）。",
+    "other": "SPX 1 日 -0.34%，5 日 +0.60%，20 日 +0.66%；相对 50 日均线 -0.01%；距 252 日高点 -5.4%；VIX 15.55。",
     "record_date": "2026-12-29",
     "sector_date": "2026-12-29",
     "thresholds": {
@@ -1825,27 +1825,27 @@
       [
        "G2",
        "利差较 60 日低点反弹",
-       "16.5%",
-       "16.2%",
-       "≥15%",
+       "—",
+       "满足",
+       "—",
        "满足",
        "接近解除"
       ],
       [
        "G2",
        "利差 20 日涨幅",
-       "-6.4%",
-       "-4.3%",
-       "≥7.5%",
+       "—",
+       "不满足",
+       "—",
        "不满足",
        "接近触发"
       ],
       [
        "G2",
        "利差距 10 日高点回落（百分点）",
-       "0.38",
-       "0.39",
-       "≤0.15",
+       "—",
+       "不满足",
+       "—",
        "不满足",
        "远离触发"
       ],
