@@ -5,6 +5,1139 @@
    "changes": [
     {
      "direction": "转差",
+     "text": "标普12月30日收7331.44（-0.84%），29日为7393.40。距90日高点从-5.4%扩大到-6.2%，相对200日线从-0.07%到-0.95%。纳指、道指、罗素2000当天分别跌0.83%、0.98%、1.53%。[系统][网上]",
+     "topic": "指数"
+    },
+    {
+     "direction": "转差",
+     "text": "VIX从12月29日的15.55升到30日的16.82，80%分位两天都是21.01，L2仍灭。20日与252日波动之比两天都是1.29。[系统]",
+     "topic": "波动"
+    },
+    {
+     "direction": "持平",
+     "text": "10年期美债收益率12月30日约5.06%，29日记录约5.07%。2年期两天都约4.87%。1月加息定价多数报道仍约85%，与29日相近。[网上][上次总结]",
+     "topic": "利率"
+    },
+    {
+     "direction": "持平",
+     "text": "高收益利差3.51%（观测日12月29日），前值3.52%。较60日低点反弹从16.2%到15.8%，接近解除该项；20日涨幅从-4.3%到-2.5%。黄灯仍灭。[系统]",
+     "topic": "信用"
+    },
+    {
+     "direction": "无法比较",
+     "text": "上次总结未记录广度。12月30日标普67涨431跌，纽交所下跌家数超过上涨家数的3倍。另查到29日纽交所该比例为1.53比1。[网上]",
+     "topic": "广度"
+    },
+    {
+     "direction": "转差",
+     "text": "12月30日11个行业ETF全部下跌，原材料跌1.7%最弱。半导体ETF相对200日线从29日的-16.0%到-17.3%，小盘股ETF从-4.4%到-5.9%。[系统][上次总结]",
+     "topic": "板块"
+    }
+   ],
+   "date": "2026-12-30",
+   "drivers": [
+    {
+     "source_ids": [
+      "s3",
+      "s4",
+      "s5"
+     ],
+     "text": "美联储12月30日14:00公布12月8–9日会议纪要：几乎所有官员认为还应继续加息，有两人左右曾考虑12月加50个基点。媒体归因于纪要偏鹰，股市走低。[网上]"
+    },
+    {
+     "source_ids": [
+      "s5",
+      "s6"
+     ],
+     "text": "媒体另一类归因是对AI投资能否持续的疑虑，科技股走弱。也有报道称，标普基金在纪要公布前已跌超1%，所以纪要不是唯一解释。[网上]"
+    },
+    {
+     "source_ids": [
+      "s7",
+      "s8",
+      "s9"
+     ],
+     "text": "SpaceX 12月30日收跌2.3%至151.00美元。直接消息是《纽约时报》当天报道其工程师私下用Anthropic模型训练Grok，访问权限被切断；马斯克对报道提出异议。收盘后马斯克称Grok 5已向部分用户开放测试。[网上]"
+    },
+    {
+     "source_ids": [
+      "s10",
+      "s8"
+     ],
+     "text": "网络安全股逆市上涨，Okta涨4.8%，领涨标普500。媒体归因于12月29日谷歌披露Gemini模型代码被盗（延续影响），以及对AI辅助攻击的担忧。[网上]"
+    },
+    {
+     "source_ids": [
+      "s11",
+      "s12"
+     ],
+     "text": "12月芝加哥PMI为53.9（预期56.6，前值57.4），8月以来最低。截至12月25日当周原油库存增496万桶，媒体归因于库存意外增加，油价当天下跌。[网上]"
+    }
+   ],
+   "environment": "转差",
+   "events": [
+    {
+     "date": "2026-12-31",
+     "name": "每周初请失业金；当天是2026年最后一个交易日",
+     "source_ids": [
+      "s16"
+     ],
+     "time_et": "08:30"
+    },
+    {
+     "date": "2027-01-01",
+     "name": "元旦，美股休市",
+     "source_ids": [
+      "s16"
+     ],
+     "time_et": null
+    },
+    {
+     "date": "2027-01-01",
+     "name": "限制中国获取先进美国芯片的法案预计生效为法律",
+     "source_ids": [
+      "s6"
+     ],
+     "time_et": null
+    },
+    {
+     "date": "2027-01-05",
+     "name": "12月ISM制造业指数（部分日历写1月4日）",
+     "source_ids": [
+      "s17"
+     ],
+     "time_et": "10:00"
+    },
+    {
+     "date": "2027-01-05",
+     "name": "11月JOLTS职位空缺",
+     "source_ids": [
+      "s18"
+     ],
+     "time_et": "10:00"
+    },
+    {
+     "date": "2027-01-06",
+     "name": "Conagra、Constellation Brands财报",
+     "source_ids": [
+      "s16"
+     ],
+     "time_et": null
+    },
+    {
+     "date": "2027-01-07",
+     "name": "每周初请失业金",
+     "source_ids": [
+      "s19"
+     ],
+     "time_et": "08:30"
+    },
+    {
+     "date": "2027-01-07",
+     "name": "12月ISM服务业指数",
+     "source_ids": [
+      "s17",
+      "s19"
+     ],
+     "time_et": "10:00"
+    },
+    {
+     "date": "2027-01-08",
+     "name": "12月非农就业（预期+7万，前值-6千；失业率预期4.1%）",
+     "source_ids": [
+      "s17",
+      "s18"
+     ],
+     "time_et": "08:30"
+    }
+   ],
+   "gaps": [
+    "收盘的52周新高、新低家数没有查到可确认的数字。盘中报道为标普11–12只新高、1只新低，纳指41–47只新高、111–184只新低，时点不同。",
+    "涨跌家数各家不一：纽交所下跌与上涨之比有“超过3比1”和“约5比1”两种说法，另有2.71比1（时点不明）。",
+    "1月加息定价：多数报道约85%，富途一文称升至约90%。没有查到纪要公布后的CME官方读数，相对29日的变化无法确认。",
+    "10年期收益率来源不一：约5.06%–5.07%，Trading Economics显示5.08%–5.09%。2年期只有单一聚合网站数据。",
+    "WTI和黄金是单一来源的约收盘价，不是官方结算价，与29日记录的期货结算价口径不同。黄金另有来源显示当天小涨。",
+    "原油库存预期值各家不一（-210万、-50万、+50万桶）。",
+    "没有查到12月30日的美国国债附息券拍卖结果。",
+    "没有查到标普500当天跌幅最大的大公司；SpaceX只是查到的下跌较受关注的大公司。当天也未查到重要大公司财报。",
+    "一家媒体称可选消费板块跌2.78%，与系统XLY的-0.6%不符，以系统为准。部分稿件给出的收盘前指数数值（如标普-1.04%或-1.13%）与收盘值不同。",
+    "12月29日VIX另有来源写15.43，以系统的15.55为准。",
+    "到1月8日的窗口内，未查到CPI、PPI、PCE、零售销售、GDP发布安排或重要期权到期日。查到的下次CPI为1月13日，下次FOMC为1月26–27日。",
+    "有日历称1月6日公布12月会议纪要，与纪要已于12月30日公布矛盾，未采用。",
+    "12月31日初请失业金的预期值没有查到。收盘后未查到明显影响大盘的重要新消息。"
+   ],
+   "generated_at": "2026-12-30T22:29:46-05:00",
+   "i18n": {
+    "en": {
+     "changes[0].text": "S&P closed at 7,331.44 (-0.84%) on December 30, compared to 7,393.40 on the 29th. The distance from the 90-day high widened from -5.4% to -6.2%, and relative to the 200-day moving average from -0.07% to -0.95%. Nasdaq, Dow Jones, and Russell 2000 fell 0.83%, 0.98%, and 1.53% respectively that day. [系统][网上]",
+     "changes[0].topic": "Index",
+     "changes[1].text": "The VIX rose from 15.55 on December 29 to 16.82 on the 30th, with the 80th percentile remaining at 21.01 on both days, and L2 is still off. The ratio of 20-day to 252-day volatility was 1.29 on both days. [系统]",
+     "changes[1].topic": "Volatility",
+     "changes[2].text": "The 10-year US Treasury yield was about 5.06% on December 30, and recorded at about 5.07% on the 29th. The 2-year yield was about 4.87% on both days. Most reports show January rate hike pricing remains around 85%, similar to the 29th. [网上][上次总结]",
+     "changes[2].topic": "Interest Rates",
+     "changes[3].text": "High-yield spread was 3.51% (observation date December 29), compared to the previous value of 3.52%. The rebound from the 60-day low decreased from 16.2% to 15.8%, close to clearing this item; the 20-day gain went from -4.3% to -2.5%. The yellow light remains off. [系统]",
+     "changes[3].topic": "Credit",
+     "changes[4].text": "Market breadth was not recorded in the previous summary. On December 30, for the S&P 500, 67 stocks rose and 431 fell, with NYSE decliners exceeding advancers by more than 3 times. Separately, the NYSE ratio on the 29th was found to be 1.53 to 1. [网上]",
+     "changes[4].topic": "Breadth",
+     "changes[5].text": "On December 30, all 11 sector ETFs fell, with materials falling 1.7% as the weakest. The semiconductor ETF relative to the 200-day moving average went from -16.0% on the 29th to -17.3%, and the small-cap ETF went from -4.4% to -5.9%. [系统][上次总结]",
+     "changes[5].topic": "Sectors",
+     "drivers[0].text": "The Federal Reserve released the minutes of the December 8–9 meeting at 14:00 on December 30: almost all officials believed rate hikes should continue, and about two people had considered a 50 basis point hike in December. Media attributed the stock market decline to the hawkish minutes. [网上]",
+     "drivers[1].text": "Another category of media attribution was doubts over the sustainability of AI investments, causing tech stocks to weaken. There were also reports that S&P funds had already fallen over 1% before the minutes were released, so the minutes were not the sole explanation. [网上]",
+     "drivers[2].text": "SpaceX closed down 2.3% at $151.00 on December 30. The direct news was a New York Times report that day stating its engineers privately trained Grok using Anthropic models, and access was cut off; Musk disputed the report. After the close, Musk stated that Grok 5 had been opened to some users for testing. [网上]",
+     "drivers[3].text": "Cybersecurity stocks rose against the market, with Okta up 4.8%, leading the S&P 500. Media attributed this to Google's disclosure on December 29 that Gemini model code was stolen (lingering effect) and concerns over AI-assisted attacks. [网上]",
+     "drivers[4].text": "December Chicago PMI was 53.9 (expected 56.6, previous reading 57.4), the lowest since August. Crude oil inventories increased by 4.96 million barrels for the week ending December 25; media attributed the oil price decline that day to the unexpected inventory build. [网上]",
+     "events[0].name": "Weekly initial jobless claims; the day is the final trading day of 2026",
+     "events[1].name": "New Year's Day, US stock market closed",
+     "events[2].name": "Bill restricting China's access to advanced US chips expected to take effect as law",
+     "events[3].name": "December ISM Manufacturing Index (some calendars list January 4)",
+     "events[4].name": "November JOLTS job openings",
+     "events[5].name": "Conagra, Constellation Brands earnings",
+     "events[6].name": "Weekly initial jobless claims",
+     "events[7].name": "December ISM Services Index",
+     "events[8].name": "December non-farm payrolls (consensus +70k, prior -6k; unemployment rate consensus 4.1%)",
+     "gaps[0]": "No verifiable figures found for the number of 52-week highs and lows at the close. Intraday reports showed 11–12 new highs and 1 new low for the S&P, and 41–47 new highs and 111–184 new lows for the Nasdaq, depending on the timing.",
+     "gaps[10]": "Within the window up to January 8, no release schedules for CPI, PPI, PCE, retail sales, GDP, or major option expiration dates were found. The next CPI found is on January 13, and the next FOMC is on January 26–27.",
+     "gaps[11]": "A calendar stated that the December meeting minutes would be released on January 6, which contradicts the minutes having already been released on December 30; it was not adopted.",
+     "gaps[12]": "No expectation value for initial jobless claims on December 31 was found. No significant new news with a noticeable market-moving impact was found after the close.",
+     "gaps[1]": "Advancers and decliners varied across sources: NYSE's declining-to-advancing ratio had two versions of \"over 3-to-1\" and \"about 5-to-1\", alongside 2.71-to-1 (timing unclear).",
+     "gaps[2]": "January rate hike pricing: most reports estimate about 85%, while an article by Futu states it rose to about 90%. No official CME readings after the minutes release were found, and the change relative to the 29th cannot be confirmed.",
+     "gaps[3]": "10-year yield sources vary: approx. 5.06%–5.07%, with Trading Economics showing 5.08%–5.09%. 2-year yield has data from only a single aggregate website.",
+     "gaps[4]": "WTI and gold are approximate closing prices from a single source, not official settlement prices, differing in basis from the futures settlement prices recorded on the 29th. Another source indicates gold inched up on the day.",
+     "gaps[5]": "Crude oil inventory expectations vary across institutions (-2.1 million, -500,000, +500,000 barrels).",
+     "gaps[6]": "No auction results for U.S. Treasury notes on December 30 were found.",
+     "gaps[7]": "No major company with the largest decline in the S&P 500 on that day was found; SpaceX was merely a prominent declining major company that was found. No important earnings reports of major companies were found for that day either.",
+     "gaps[8]": "One media outlet reported that the consumer discretionary sector fell 2.78%, which is inconsistent with the -0.6% from the XLY system; the system data prevails. Some drafts provided pre-closing index values (such as S&P -1.04% or -1.13%) that differ from the closing values.",
+     "gaps[9]": "Another source reported VIX as 15.43 on December 29; the system's 15.55 prevails.",
+     "observations[0].text": "Whether the S&P close returned to or above the 200-day moving average (relative value ≥ 0%). On December 29, it was -0.07%. [系统]",
+     "observations[1].text": "Whether the VIX close was higher than 21.01. This is the 80th percentile from December 29; the percentile value will change subsequently, and L2 is subject to the system's value of the day. [系统]",
+     "observations[2].text": "Whether the yellow light is illuminated (all three conditions of G2 met simultaneously). On December 29, it was off. [系统]",
+     "observations[3].text": "Whether the red light is re-illuminated. On December 29, it was off, with 1 W′ light on. [系统]",
+     "observations[4].text": "After the release of the December meeting minutes, is the market pricing for a 25 basis point rate hike in January higher or lower than the approximately 85% on December 29? [网上]",
+     "one_line": "December 30 worsened compared to December 29: S&P fell 0.84%, further below the 200-day moving average, with broad-based declines; red and yellow lights remained off. [系统][网上]",
+     "prev_ai.one_line": "December 29 was slightly worse than the 28th: the S&P closed slightly back below the 200-day moving average, tech stocks weakened, and U.S. Treasury yields rose; the red light and yellow light remain off.",
+     "risk_view.reasons[0]": "On December 30, both the red and yellow lights were off. Only one light (L1) of W′ was lit, falling short of two. VIX was 16.82, below the 80th percentile of 21.01. High-yield spread was 3.51% (observation date December 29), not widening. [系统]",
+     "risk_view.reasons[1]": "The weaker side is intensifying: S&P is 0.95% below the 200-day moving average, small-cap ETF is 5.9% lower, and semiconductor ETF is 17.3% lower. On that day, 67 S&P component stocks rose and 431 fell. [系统][网上]",
+     "risk_view.reasons[2]": "The 10-year US Treasury yield remained above 5% on December 30, and meeting minutes showed most officials favored continued rate hikes. Such pressures are not directly factored into the system's lights. [网上][推测]",
+     "risk_view.wrong_if[0]": "If the VIX breaks above the day's 80th percentile while the S&P remains below the 200-day moving average, W′ will reach two lights, making \"neutral\" look optimistic. [推测]",
+     "risk_view.wrong_if[1]": "If high-yield spreads rebound, causing all three conditions of G2 to be met simultaneously and the yellow light to turn on, the assessment of \"stable credit\" will no longer hold. [推测]",
+     "risk_view.wrong_if[2]": "If the S&P returns above the 200-day moving average and the gaps between small caps and semiconductors relative to their moving averages narrow significantly, \"neutral\" might be overly cautious. [推测]",
+     "watch[0].text": "Whether the S&P close relative to the 200-day moving average returned to 0% or above. On December 30, it was -0.95%. [系统]",
+     "watch[1].text": "Whether the VIX close is higher than 21.01. This is the 80th percentile as of December 30, which will change thereafter; L2 is subject to the system's value on the day. [系统]",
+     "watch[2].text": "Whether the original early warning W′ is triggered (at least two lights are on). Only L1 is on as of December 30. [系统]",
+     "watch[3].text": "Whether the yellow light is on (all three conditions of G2 are met simultaneously). It was off on December 30. [系统]",
+     "watch[4].text": "Whether the decline from the 90-day highest close reaches 8% or more. It was 6.2% on December 30. This is an observation line, not a system light. [系统]",
+     "web_quotes[0].change": "-0.83%",
+     "web_quotes[0].name": "Nasdaq Composite Index",
+     "web_quotes[0].value": "24729.82",
+     "web_quotes[1].change": "-0.98%",
+     "web_quotes[1].name": "Dow Jones Industrial Average",
+     "web_quotes[1].value": "49962.51",
+     "web_quotes[2].change": "-1.53%",
+     "web_quotes[2].name": "Russell 2000 Index",
+     "web_quotes[2].value": "2645.17",
+     "web_quotes[3].change": "About -1 bps",
+     "web_quotes[3].name": "10-year US Treasury yield",
+     "web_quotes[3].value": "About 5.06%",
+     "web_quotes[4].change": "Basically flat",
+     "web_quotes[4].name": "2-year US Treasury yield",
+     "web_quotes[4].value": "About 4.87%",
+     "web_quotes[5].change": "About +0.19%",
+     "web_quotes[5].name": "US Dollar Index",
+     "web_quotes[5].value": "About 106.99",
+     "web_quotes[6].change": "-2.09%",
+     "web_quotes[6].name": "WTI Crude Oil (approx. closing price, USD/barrel)",
+     "web_quotes[6].value": "About 77.64",
+     "web_quotes[7].change": "-0.60%",
+     "web_quotes[7].name": "Gold (approximate closing price, USD/oz)",
+     "web_quotes[7].value": "About 3522",
+     "web_quotes[8].change": "Previous value 57.4, expected 56.6",
+     "web_quotes[8].name": "Chicago PMI (December)",
+     "web_quotes[8].value": "53.9",
+     "web_quotes[9].change": "Similar to the 29th",
+     "web_quotes[9].name": "Pricing for a 25 bps rate hike at the January FOMC",
+     "web_quotes[9].value": "About 85%"
+    },
+    "fr": {
+     "changes[0].text": "Le 30 décembre, le S&P a clôturé à 7331.44 (-0.84 %), contre 7393.40 le 29. L'écart par rapport au plus haut de 90 jours s'est élargi, passant de -5.4 % à -6.2 %, et celui par rapport à la moyenne mobile à 200 jours est passé de -0.07 % à -0.95 %. Le Nasdaq, le Dow Jones et le Russell 2000 ont reculé respectivement de 0.83 %, 0.98 % et 1.53 % ce jour-là.[系统][网上]",
+     "changes[0].topic": "Indice",
+     "changes[1].text": "Le VIX est passé de 15.55 le 29 décembre à 16.82 le 30, le 80e centile restant à 21.01 les deux jours, et le L2 est toujours éteint. Le ratio entre la volatilité à 20 jours et à 252 jours était de 1.29 les deux jours. [系统]",
+     "changes[1].topic": "Volatilité",
+     "changes[2].text": "Le rendement des bons du Trésor américain à 10 ans s'élevait à environ 5.06 % le 30 décembre, contre environ 5.07 % enregistré le 29. Celui à 2 ans était d'environ 4.87 % les deux jours. La plupart des reportings indiquent que la valorisation d'une hausse des taux en janvier reste à environ 85 %, ce qui est proche du 29. [网上][上次总结]",
+     "changes[2].topic": "Taux d'intérêt",
+     "changes[3].text": "Le spread des obligations à hauts rendements était de 3.51 % (date d'observation : 29 décembre), contre une valeur précédente de 3.52 %. Le rebond par rapport au point bas sur 60 jours est passé de 16.2 % à 15.8 %, se rapprochant de la levée de cet indicateur ; la hausse sur 20 jours est passée de -4.3 % à -2.5 %. Le voyant jaune est toujours éteint. [系统]",
+     "changes[3].topic": "Crédit",
+     "changes[4].text": "La largeur du marché n'a pas été enregistrée lors du dernier récapitulatif. Le 30 décembre, le S&P a affiché 67 hausses pour 431 baisses, et le nombre de titres en baisse à la Bourse de New York (NYSE) a dépassé plus de 3 fois celui des titres en hausse. Par ailleurs, il a été constaté que ce ratio était de 1.53 pour 1 le 29 pour le NYSE. [网上]",
+     "changes[4].topic": "Ampleur",
+     "changes[5].text": "Le 30 décembre, les 11 ETF sectoriels ont tous baissé, les matières premières affichant la plus forte baisse avec 1.7 %. L'ETF des semi-conducteurs par rapport à la moyenne mobile à 200 jours est passé de -16.0 % le 29 à -17.3 %, et l'ETF des petites capitalisations de -4.4 % à -5.9 %. [系统][上次总结]",
+     "changes[5].topic": "Secteurs",
+     "drivers[0].text": "Le 30 décembre à 14h00, la Réserve fédérale a publié le compte rendu de sa réunion des 8 et 9 décembre : presque tous les responsables ont estimé que les taux devaient continuer à augmenter, et environ deux d'entre eux avaient envisagé une hausse de 50 points de base en décembre. Les médias ont attribué la baisse du marché boursier à ce compte rendu jugé faucon.[网上]",
+     "drivers[1].text": "Une autre catégorie d'explications avancées par les médias concerne les doutes sur la pérennité des investissements dans l'IA, entraînant un affaiblissement des valeurs technologiques. Des articles ont également indiqué que les fonds du S&P avaient déjà chuté de plus de 1 % avant la publication du compte rendu, ce qui signifie que ce dernier n'est pas la seule explication.[网上]",
+     "drivers[2].text": "SpaceX a clôturé en baisse de 2.3 % à 151.00 dollars le 30 décembre. La nouvelle directe est issue d'un article du New York Times du même jour rapportant que ses ingénieurs avaient utilisé en privé le modèle d'Anthropic pour entraîner Grok, et que l'accès avait été coupé ; Musk a contesté les informations de l'article. Après la clôture, Musk a déclaré que Grok 5 avait été ouvert en phase de test à certains utilisateurs.[网上]",
+     "drivers[3].text": "Les actions de cybersécurité ont progressé à contrecourant du marché, Okta gagnant 4.8 % et menant le S&P 500. Les médias ont attribué cette hausse à la divulgation par Google le 29 décembre du vol du code du modèle Gemini (effet de persistance), ainsi qu'aux inquiétudes concernant les cyberattaques assistées par l'IA.[网上]",
+     "drivers[4].text": "En décembre, le PMI de Chicago s'est établi à 53.9 (attendu à 56.6, valeur précédente de 57.4), soit son niveau le plus bas depuis le mois d'août. Pour la semaine close au 25 décembre, les stocks de pétrole brut ont augmenté de 4.96 millions de barils ; les médias ont attribué la baisse des prix du pétrole ce jour-là à cette hausse inattendue des stocks.[网上]",
+     "events[0].name": "Demandes initiales d'allocations chômage hebdomadaires ; ce jour-là est le dernier jour de négociation de 2026",
+     "events[1].name": "Jour de l'An, les bourses américaines sont fermées",
+     "events[2].name": "La loi limitant l'accès de la Chine aux puces américaines avancées devrait entrer en vigueur",
+     "events[3].name": "Indice manufacturier ISM de décembre (certains calendriers indiquent le 4 janvier)",
+     "events[4].name": "Offres d'emploi JOLTS de novembre",
+     "events[5].name": "Résultats financiers de Conagra, Constellation Brands",
+     "events[6].name": "Demandes initiales d'allocations chômage hebdomadaires",
+     "events[7].name": "Indice des services ISM de décembre",
+     "events[8].name": "Emplois non agricoles de décembre (attendu à +70 000, précédent -6 000 ; taux de chômage attendu à 4.1 %)",
+     "gaps[0]": "Aucun chiffre confirmable n'a été trouvé pour le nombre de nouveaux sommets et de nouveaux plus bas sur 52 semaines à la clôture. Les rapports intraday indiquaient 11 à 12 nouveaux sommets et 1 nouveau plus bas pour le S&P, et 41 à 47 nouveaux sommets et 111 à 184 nouveaux plus bas pour le Nasdaq, selon les moments.",
+     "gaps[10]": "Dans la fenêtre allant jusqu'au 8 janvier, aucun calendrier de publication pour l'IPC, l'IPP, l'IPPC, les ventes au détail, le PIB ni aucune date d'expiration d'options importantes n'a été trouvé. Le prochain IPC trouvé est prévu pour le 13 janvier, et le prochain FOMC pour les 26–27 janvier.",
+     "gaps[11]": "Un calendrier indique la publication du compte rendu de la réunion de décembre le 6 janvier, ce qui contredit le fait que le compte rendu a déjà été publié le 30 décembre ; cette information n'a pas été retenue.",
+     "gaps[12]": "Aucune prévision n'a été trouvée concernant les inscriptions hebdomadaires au chômage du 31 décembre. Aucune nouvelle majeure susceptible d'influencer nettement l'ensemble du marché n'a été trouvée après la clôture.",
+     "gaps[1]": "Le nombre de valeurs en hausse et en baisse varie selon les sources : pour le ratio des actions en baisse par rapport aux actions en hausse sur le NYSE, il existe deux versions, « plus de 3 contre 1 » et « environ 5 contre 1 », ainsi qu'un ratio de 2.71 contre 1 (moment indéterminé).",
+     "gaps[2]": "Tarification de la hausse des taux en janvier : la plupart des rapports indiquent environ 85 %, un article de Futu mentionne une hausse à environ 90 %. La lecture officielle du CME après la publication du compte rendu n'a pas été trouvée, et l'évolution par rapport au 29 ne peut pas être confirmée.",
+     "gaps[3]": "Les sources pour le rendement à 10 ans varient : environ 5.06 %–5.07 %, Trading Economics indique 5.08 %–5.09 %. Pour le 2 ans, il n'y a que les données d'un seul site agrégateur.",
+     "gaps[4]": "Le WTI et l'or proviennent d'une source unique pour les prix de clôture approximatifs et non pour les cours de règlement officiels, ce qui diffère de la base de calcul des cours de règlement à terme enregistrés le 29. Une autre source indique que l'or a légèrement progressé ce jour-là.",
+     "gaps[5]": "Les prévisions concernant les stocks de pétrole brut divergent selon les sources (-2.1 millions, -0.5 million, +0.5 million de barils).",
+     "gaps[6]": "Aucun résultat d'adjudication de notes du Trésor américain pour le 30 décembre n'a été trouvé.",
+     "gaps[7]": "Aucune grande entreprise enregistrant la plus forte baisse du S&P 500 ce jour-là n'a été trouvée ; SpaceX est simplement la grande entreprise en baisse qui a retenu le plus l'attention. Aucun résultat financier important de grande entreprise n'a non plus été trouvé pour cette journée.",
+     "gaps[8]": "Un média indique que le secteur de la consommation discrétionnaire a chuté de 2.78 %, ce qui ne correspond pas au -0.6 % du système XLY ; les données du système font foi. Certaines dépêches fournissent des valeurs d'indice avant la clôture (telles que S&P -1.04 % ou -1.13 %) qui diffèrent des valeurs de clôture.",
+     "gaps[9]": "Pour le VIX du 29 décembre, une autre source indique 15.43, la valeur de 15.55 du système fait foi.",
+     "observations[0].text": "Le S&P a-t-il clôturé au niveau ou au-dessus de la moyenne mobile à 200 jours (valeur relative ≥ 0 %) ? Le 29 décembre, il était à -0.07 %. [系统]",
+     "observations[1].text": "Le VIX a-t-il clôturé au-dessus de 21.01 ? Il s'agit du 80e centile du 29 décembre ; la valeur du centile changera par la suite, le L2 se basant sur la valeur du système du jour même. [系统]",
+     "observations[2].text": "Le voyant jaune est-il allumé (les trois conditions de G2 sont remplies simultanément) ? Il était éteint le 29 décembre. [系统]",
+     "observations[3].text": "Le voyant rouge est-il rallumé ? Il était éteint le 29 décembre, avec 1 voyant W′ allumé. [系统]",
+     "observations[4].text": "Après la publication du compte rendu de la réunion de décembre, la valorisation de marché pour une hausse de taux de 25 points de base en janvier est-elle supérieure ou inférieure à celle d'environ 85 % du 29 décembre ? [网上]",
+     "one_line": "Détérioration du 30 décembre par rapport au 29 : le S&P en baisse de 0.84 %, creusant son écart sous la moyenne mobile à 200 jours, avec une baisse généralisée ; les voyants rouge et jaune restent éteints.[系统][网上]",
+     "prev_ai.one_line": "29 décembre légèrement moins bon que le 28 : le S&P a clôturé en légère baisse sous la moyenne mobile à 200 jours, les valeurs technologiques se sont affaiblies, et les rendements obligataires américains ont augmenté ; le voyant rouge et le voyant jaune restent éteints.",
+     "risk_view.reasons[0]": "Le 30 décembre, les voyants rouge et jaune sont tous deux éteints. W′ n'allume que L1 (un seul voyant), ce qui n'atteint pas deux. Le VIX est à 16.82, inférieur au seuil du 80e percentile de 21.01. Le spread des obligations à haut rendement est de 3.51 % (jour d'observation le 29 décembre), sans élargissement.[系统]",
+     "risk_view.reasons[1]": "Le côté plus faible s'alourdit : le S&P est de 0.95 % sous la moyenne mobile à 200 jours, l'ETF des petites capitalisations est de 5.9 % en dessous, et l'ETF des semi-conducteurs de 17.3 %. Ce jour-là, 67 actions composant le S&P ont progressé et 431 ont reculé.[系统][网上]",
+     "risk_view.reasons[2]": "Le rendement des bons du Trésor américain à 10 ans est resté au-dessus de 5 % le 30 décembre, et le compte rendu de réunion a montré que la majorité des responsables penchaient pour de nouvelles hausses de taux. Ce type de pression ne se reflète pas directement dans les voyants du système.[网上][推测]",
+     "risk_view.wrong_if[0]": "Si le VIX dépasse le 80e percentile du jour, tandis que le S&P reste sous la moyenne mobile à 200 jours, W′ atteindra deux voyants, ce qui rendrait l'évaluation « neutre » trop optimiste.[推测]",
+     "risk_view.wrong_if[1]": "Si le spread des obligations à haut rendement rebondit, de sorte que les trois critères de G2 soient satisfaits simultanément et que le voyant jaune s'allume, le jugement de « stabilité du crédit » ne tiendra plus.[推测]",
+     "risk_view.wrong_if[2]": "Si le S&P repasse au-dessus de la moyenne mobile à 200 jours et que l'écart entre les petites capitalisations, les semi-conducteurs et leurs moyennes mobiles se réduit sensiblement, « neutre » pourrait être considéré comme trop prudent.[推测]",
+     "watch[0].text": "La clôture du S&P par rapport à la moyenne mobile à 200 jours est-elle revenue à 0 % ou plus ? Elle était de -0.95 % le 30 décembre. [系统]",
+     "watch[1].text": "Le VIX a-t-il clôturé au-dessus de 21.01 ? Il s'agit du centile de 80 % du 30 décembre, qui fluctuera par la suite, L2 devant se baser sur la valeur du système du jour. [系统]",
+     "watch[2].text": "L'alerte originale W′ a-t-elle été déclenchée (au moins deux voyants allumés) ? Le 30 décembre, seul le voyant L1 est allumé. [系统]",
+     "watch[3].text": "Le voyant jaune est-il allumé (les trois conditions de G2 sont remplies simultanément) ? Éteint le 30 décembre. [系统]",
+     "watch[4].text": "La baisse par rapport au plus haut de clôture sur 90 jours a-t-elle atteint 8 % ou plus ? Elle était de 6.2 % le 30 décembre. Il s'agit d'une ligne d'observation et non d'un voyant du système. [系统]",
+     "web_quotes[0].change": "-0.83%",
+     "web_quotes[0].name": "Indice Nasdaq Composite",
+     "web_quotes[0].value": "24729.82",
+     "web_quotes[1].change": "-0.98%",
+     "web_quotes[1].name": "Indice Dow Jones Industrial Average",
+     "web_quotes[1].value": "49962.51",
+     "web_quotes[2].change": "-1.53%",
+     "web_quotes[2].name": "Indice Russell 2000",
+     "web_quotes[2].value": "2645.17",
+     "web_quotes[3].change": "environ -1 point de base",
+     "web_quotes[3].name": "Rendement du Trésor à 10 ans",
+     "web_quotes[3].value": "environ 5.06%",
+     "web_quotes[4].change": "pratiquement stable",
+     "web_quotes[4].name": "Rendement du Trésor à 2 ans",
+     "web_quotes[4].value": "environ 4.87%",
+     "web_quotes[5].change": "environ +0.19%",
+     "web_quotes[5].name": "Indice du dollar",
+     "web_quotes[5].value": "environ 106.99",
+     "web_quotes[6].change": "-2.09%",
+     "web_quotes[6].name": "Pétrole brut WTI (cours de clôture environ, USD/baril)",
+     "web_quotes[6].value": "environ 77.64",
+     "web_quotes[7].change": "-0.60%",
+     "web_quotes[7].name": "Or (cours de clôture env., USD/once)",
+     "web_quotes[7].value": "environ 3522",
+     "web_quotes[8].change": "Précédent : 57.4, Attendu : 56.6",
+     "web_quotes[8].name": "PMI de Chicago (décembre)",
+     "web_quotes[8].value": "53.9",
+     "web_quotes[9].change": "Similaire au 29",
+     "web_quotes[9].name": "Tarification d'une hausse de taux de 25 points de base par le FOMC en janvier",
+     "web_quotes[9].value": "environ 85%"
+    },
+    "ja": {
+     "changes[0].text": "S&Pは12月30日に7331.44（-0.84%）で引け、29日は7393.40であった。90日高値からの落差は-5.4%から-6.2%へ拡大し、200日均線からの乖離は-0.07%から-0.95%へ拡大した。ナスダック、ダウ、ラッセル2000は当日にそれぞれ0.83%、0.98%、1.53%下落した。[系统][网上]",
+     "changes[0].topic": "指数",
+     "changes[1].text": "VIXは12月29日の15.55から30日の16.82に上昇し、80パーセンタイルは両日とも21.01であり、L2は依然として消灯している。20日と252日のボラティリティ比率は両日とも1.29である。[系统]",
+     "changes[1].topic": "ボラティリティ",
+     "changes[2].text": "10年債利回りは12月30日が約5.06%、29日の記録は約5.07%であった。2年債は両日とも約4.87%である。1月の利上げ織り込みは大部分の報道で依然として約85%であり、29日と同水準である。[网上][上次总结]",
+     "changes[2].topic": "金利",
+     "changes[3].text": "ハイイールドスプレッドは3.51%（観測日12月29日）、前値は3.52%であった。60日安値からの反発は16.2%から15.8%へと縮小し、同項目の解除に近づいている。20日の上昇率は-4.3%から-2.5%になった。黄ランプは依然として消灯している。[系统]",
+     "changes[3].topic": "クレジット",
+     "changes[4].text": "前回のまとめでは市場の幅は記録されていない。12月30日のS&Pは67銘柄上昇、431銘柄下落であり、NYSEの下落銘柄数は上昇銘柄数の3倍を超えた。また、29日のNYSEにおける同比率は1.53対1であったことが確認されている。[网上]",
+     "changes[4].topic": "市場の幅",
+     "changes[5].text": "12月30日は11のセクターETFがすべて下落し、素材セクターが1.7%下落して最も弱かった。半導体ETFの200日移動平均線に対する相対値は29日の-16.0%から-17.3%になり、小型株ETFは-4.4%から-5.9%になった。[系统][上次总结]",
+     "changes[5].topic": "セクター",
+     "drivers[0].text": "FRBは12月30日14:00に12月8〜9日のFOMC議事要旨を公表：ほぼすべての当局者がさらに利上げを続けるべきだと考え、2人程度が12月の50bp利上げを検討したことがあった。メディアは議事要旨がタカ派的だったことを下落の要因に挙げ、株価は軟調となった。[网上]",
+     "drivers[1].text": "メディアによるもう一つの要因分析は、AI投資が持続可能かどうかの懸念であり、ハイテク株が軟調となった。また、S&Pファンドは議事要旨公表前にすでに1%超下落していたという報道もあり、議事要旨だけが唯一の説明ではない。[网上]",
+     "drivers[2].text": "スペースXは12月30日に2.3%下落し151.00ドルとなった。直接の材料は、ニューヨーク・タイムズ紙が同日、エンジニアが非公式にAnthropicのモデルを使ってGrokの訓練を行ったと報じたことであり、アクセス権が遮断された；マスク氏はこの報道に異議を唱えた。市場閉場後、マスク氏はGrok 5の一部のユーザーへのテスト開放を発表した。[网上]",
+     "drivers[3].text": "サイバーセキュリティ関連株は市場全体に逆行して上昇し、Oktaは4.8%上昇してS&P 500の上げを主導した。メディアは、12月29日にグーグルがGeminiモデルのコード盗難を公表したこと（延续影響）、およびAI支援型攻撃に対する懸念を要因として挙げている。[网上]",
+     "drivers[4].text": "12月のシカゴPMIは53.9（予想56.6、前値57.4）となり、8月以来の低水準となった。12月25日までの週の原油在庫は496万バレル増加し、メディアは在庫の予想外の増加を要因として、原油価格は同日下落した。[网上]",
+     "events[0].name": "週次新規失業保険申請件数；当日は2026年最後の取引日",
+     "events[1].name": "元日、米国株休場",
+     "events[2].name": "中国による米国の先端チップ取得を制限する法案が法律として発効する見込み",
+     "events[3].name": "12月ISM製造業景況指数（カレンダーによっては1月4日と記載）",
+     "events[4].name": "11月JOLTS求人件数",
+     "events[5].name": "コナグラ・ブランズ、コンステレーション・ブランドの決算",
+     "events[6].name": "週次新規失業保険申請件数",
+     "events[7].name": "12月ISM非製造業景況指数",
+     "events[8].name": "12月非農業部門雇用者数（予想＋7万、前月比－6千；失業率予想4.1%）",
+     "gaps[0]": "終値ベースの52週新高値・新安値銘柄数は確認可能な数値が見つからなかった。場中の報道では、S&Pは新高値11～12銘柄、新安値1銘柄、ナスダックは新高値41～47銘柄、新安値111～184銘柄であり、時点によって異なる。",
+     "gaps[10]": "1月8日までの期間内において、CPI、PPI、PCE、小売売上高、GDPの発表スケジュール、または重要なオプション満期日は確認できなかった。次回CPIは1月13日、次回FOMCは1月26〜27日であることが確認された。",
+     "gaps[11]": "1月6日に12月会合の議事録が公表されるとするカレンダーがあるが、議事録がすでに12月30日に公表されたという事実と矛盾するため、採用しなかった。",
+     "gaps[12]": "12月31日の新規失業保険申請件数の予想値は見つからなかった。大盤に大きな影響を与えるような重要な新着ニュースは、引け後には確認されなかった。",
+     "gaps[1]": "値上がり・値下がり銘柄数は情報源によって異なる：NYSEの下落と上昇の比率は「3対1超」と「約5対1」の2つの説があり、このほかに2.71対1（時点不明）もある。",
+     "gaps[2]": "1月の利上げ織り込み：大半の報道が約85%、富途（Futu）の記事では約90%に上昇とした。議事録公表後のCME公式データは見つからず、29日からの変化は確認できない。",
+     "gaps[3]": "10年債利回りは情報源により異なる：約5.06%〜5.07%、Trading Economicsでは5.08%〜5.09%を示している。2年債は単一のアグリゲーションサイトのデータのみである。",
+     "gaps[4]": "WTIと金（ゴールド）は単一ソースによる概算終値であり、公式な清算値ではない。29日に記録された先物清算値とは算出基準が異なる。金については、当日に微小な上昇を示した別の情報源もある。",
+     "gaps[5]": "原油在庫の予想値は各社で異なる（-210万バレル、-50万バレル、+50万バレル）。",
+     "gaps[6]": "12月30日の米国債利付債の入札結果は見つからなかった。",
+     "gaps[7]": "当日のS&P 500で下落率が最大だった大企業は見つからなかった。SpaceXは、下落が比較的注目された大企業として見つかったものである。また当日は、重要な大企業の決算発表も見当たらなかった。",
+     "gaps[8]": "あるメディアは一般消費財セクターが2.78%下落したとしているが、システム上のXLYの-0.6%と一致しないため、システム側を基準とする。一部の原稿に記載されている引け前の指数数値（S&Pの-1.04%や-1.13%など）は終値の数値とは異なる。",
+     "gaps[9]": "12月29日のVIXについて、15.43とする別の情報源もあるが、システムの15.55を基準とする。",
+     "observations[0].text": "S&Pの終値が200日移動平均線以上に戻ったか（相対値≧0%）。12月29日時点では-0.07%であった。[系统]",
+     "observations[1].text": "VIXの終値が21.01より高いか。これは12月29日の80パーセンタイルであり、パーセンタイル値はその後変動するが、L2はシステムの当日値を基準とする。[系统]",
+     "observations[2].text": "黄ランプが点灯したか（G2の3つの条件を同時に満たす）。12月29日時点では消灯していた。[系统]",
+     "observations[3].text": "赤ランプが再点灯したか。12月29日時点では消灯しており、W′は1つ点灯していた。[系统]",
+     "observations[4].text": "12月開催のFOMC議事要旨公表後、1月の25bp利上げに対する市場の織り込みは12月29日の約85%より高いか、あるいは低いか。[网上]",
+     "one_line": "12月30日は29日比で悪化：S&Pは0.84%下落し、200日均線をさらに下回り、下落の幅が広い；赤ランプ、黄ランプは依然として消灯。[系统][网上]",
+     "prev_ai.one_line": "12月29日は28日比でやや軟調：S&P終値は小幅に下落して200日移動平均線を下回り、ハイテク株が弱含み、米国債利回りが上昇。赤ランプ、黄ランプは引き続き消灯。",
+     "risk_view.reasons[0]": "12月30日は赤ランプ、黄ランプともに消灯。W′はL1の1つのみ点灯し、2つには達していない。VIXは16.82で、80パーセンタイル値の21.01を下回っている。ハイイールド・スプレッドは3.51%（観測日12月29日）で、拡大していない。[系统]",
+     "risk_view.reasons[1]": "弱含みの側面が強まっている：S&Pは200日均線を0.95%下回り、小型株ETFは5.9%下回り、半導体ETFは17.3%下回っている。当日はS&P構成銘柄のうち67銘柄が上昇、431銘柄が下落。[系统][网上]",
+     "risk_view.reasons[2]": "10年債利回りは12月30日時点でも5%超にあり、議事要旨では過半数の当局者が追加利上げ継続に傾いていたことが示された。こうした圧力はシステムのランプに直接反映されない。[网上][推测]",
+     "risk_view.wrong_if[0]": "もしVIXが当日の80パーセンタイル値を上抜けし、同時にS&Pが依然として200日均線を下回っていれば、W′は2つ点灯することになり、「中立」では楽観的すぎる。[推测]",
+     "risk_view.wrong_if[1]": "もしハイイールド・スプレッドが反発し、G2の3つの条件を同時に満たして黄ランプが点灯すれば、「信用が安定している」という判断は成り立たなくなる。[推测]",
+     "risk_view.wrong_if[2]": "もしS&Pが再び200日均線の上方に戻り、かつ小型株と半導体の移動平均線に対する乖離が大幅に縮小すれば、「中立」は慎重すぎるかもしれない。[推测]",
+     "watch[0].text": "S&Pの終値は200日移動平均線に対して0%以上に戻ったか。12月30日時点では-0.95%であった。[系统]",
+     "watch[1].text": "VIXの終値が21.01を上回っているか。これは12月30日時点の80パーセンタイルであり、その後変動する。L2はシステム上の当日値を基準とする。[系统]",
+     "watch[2].text": "元々の警戒シグナルW′が発動されたか（少なくとも2つのランプが点灯）。12月30日時点ではL1の1つのみ点灯。[系统]",
+     "watch[3].text": "黄ランプが点灯しているか（G2の3つの条件を同時に満たす）。12月30日時点では消灯。[系统]",
+     "watch[4].text": "過去90日間の最高終値からの下落率が8%以上に達しているか。12月30日時点では6.2%。これは観察ラインであり、システムのランプではない。[系统]",
+     "web_quotes[0].change": "-0.83%",
+     "web_quotes[0].name": "ナスダック総合指数",
+     "web_quotes[0].value": "24729.82",
+     "web_quotes[1].change": "-0.98%",
+     "web_quotes[1].name": "ダウ工業株30種平均",
+     "web_quotes[1].value": "49962.51",
+     "web_quotes[2].change": "-1.53%",
+     "web_quotes[2].name": "ラッセル2000指数",
+     "web_quotes[2].value": "2645.17",
+     "web_quotes[3].change": "約-1bp",
+     "web_quotes[3].name": "10年物米国債利回り",
+     "web_quotes[3].value": "約5.06%",
+     "web_quotes[4].change": "ほぼ横ばい",
+     "web_quotes[4].name": "2年物米国債利回り",
+     "web_quotes[4].value": "約4.87%",
+     "web_quotes[5].change": "約+0.19%",
+     "web_quotes[5].name": "ドルインデックス",
+     "web_quotes[5].value": "約106.99",
+     "web_quotes[6].change": "-2.09%",
+     "web_quotes[6].name": "WTI原油（約終値、米ドル/バレル）",
+     "web_quotes[6].value": "約77.64",
+     "web_quotes[7].change": "-0.60%",
+     "web_quotes[7].name": "金（約終値、米ドル/オンス）",
+     "web_quotes[7].value": "約3522",
+     "web_quotes[8].change": "前値57.4、予想56.6",
+     "web_quotes[8].name": "シカゴPMI（12月）",
+     "web_quotes[8].value": "53.9",
+     "web_quotes[9].change": "29日と同水準",
+     "web_quotes[9].name": "1月FOMC利上げ25bpsの織り込み",
+     "web_quotes[9].value": "約85%"
+    }
+   },
+   "lamps": [
+    {
+     "name": "红灯",
+     "value": 0
+    },
+    {
+     "name": "黄灯",
+     "value": 0
+    },
+    {
+     "name": "W′",
+     "value": 0
+    },
+    {
+     "name": "L1",
+     "value": 1
+    },
+    {
+     "name": "L2",
+     "value": 0
+    },
+    {
+     "name": "L3",
+     "value": 0
+    }
+   ],
+   "model": "claude-sonnet-5-6",
+   "observations": [
+    {
+     "due_date": "2027-01-06",
+     "evidence": "2026-12-30 SPX_VS_MA200=-0.9536447206",
+     "from_date": "2026-12-29",
+     "id": "2026-12-29-1",
+     "item": "SPX_VS_MA200",
+     "manual_result": null,
+     "mode": "期间任一天",
+     "note": null,
+     "op": ">=",
+     "result": "未到期",
+     "source_ids": [],
+     "start_date": "2026-12-30",
+     "text": "标普收盘是否回到200日均线或以上（相对值≥0%）。12月29日为-0.07%。[系统]",
+     "threshold": 0
+    },
+    {
+     "due_date": "2027-01-06",
+     "evidence": "2026-12-30 VIX=16.81999969482422",
+     "from_date": "2026-12-29",
+     "id": "2026-12-29-2",
+     "item": "VIX",
+     "manual_result": null,
+     "mode": "期间任一天",
+     "note": null,
+     "op": ">",
+     "result": "未到期",
+     "source_ids": [],
+     "start_date": "2026-12-30",
+     "text": "VIX收盘是否高于21.01。这是12月29日的80%分位，分位值之后会变动，L2以系统当日值为准。[系统]",
+     "threshold": 21.01
+    },
+    {
+     "due_date": "2027-01-06",
+     "evidence": "2026-12-30 YELLOW=0",
+     "from_date": "2026-12-29",
+     "id": "2026-12-29-3",
+     "item": "YELLOW",
+     "manual_result": null,
+     "mode": "期间任一天",
+     "note": null,
+     "op": "=",
+     "result": "未到期",
+     "source_ids": [],
+     "start_date": "2026-12-30",
+     "text": "黄灯是否点亮（G2三项同时满足）。12月29日为灭。[系统]",
+     "threshold": 1
+    },
+    {
+     "due_date": "2027-01-06",
+     "evidence": "2026-12-30 RED=0",
+     "from_date": "2026-12-29",
+     "id": "2026-12-29-4",
+     "item": "RED",
+     "manual_result": null,
+     "mode": "期间任一天",
+     "note": null,
+     "op": "=",
+     "result": "未到期",
+     "source_ids": [],
+     "start_date": "2026-12-30",
+     "text": "红灯是否重新点亮。12月29日为灭，W′亮1盏。[系统]",
+     "threshold": 1
+    },
+    {
+     "due_date": "2026-12-31",
+     "evidence": "请按原标准核对美国市场事件",
+     "from_date": "2026-12-29",
+     "id": "2026-12-29-5",
+     "item": null,
+     "manual_result": null,
+     "mode": "到期当天",
+     "note": null,
+     "op": null,
+     "result": "未到期",
+     "source_ids": [],
+     "start_date": "2026-12-30",
+     "text": "12月会议纪要公布后，1月加息25个基点的市场定价高于还是低于12月29日的约85%。[网上]",
+     "threshold": null
+    }
+   ],
+   "one_line": "12月30日比29日转差：标普跌0.84%，更深地低于200日线，下跌面广；红灯、黄灯仍灭。[系统][网上]",
+   "package_sha256": "883f73b5927fd7f2cdebfc121ce7356d36ae79317ccdfbb68bf903de3326e55f",
+   "prev_ai": {
+    "date": "2026-12-29",
+    "is_previous_session": true,
+    "one_line": "12月29日比28日略差：标普收盘小幅跌回200日线下方，科技股走弱，美债收益率上行；红灯、黄灯仍灭。",
+    "risk_view": {
+     "level": "中性",
+     "reasons": [
+      "12月29日红灯、黄灯都灭。W′只亮L1一盏，未到两盏的触发条件。VIX 15.55，低于80%分位21.01；高收益利差3.52%（观测日12月28日），没有走阔。[系统]",
+      "偏弱的一面：12月29日标普低于200日线0.07%。半导体ETF低于200日线16.0%，小盘股ETF低于200日线4.4%。[系统]",
+      "利率是另一项压力：12月29日7年期美债拍卖需求偏弱，投标倍数为2021年12月以来最低。[网上] 这类压力不直接计入系统的灯。[推测]"
+     ],
+     "wrong_if": [
+      "如果VIX升破80%分位（12月29日为21.01），同时标普仍在200日线下，W′会达到两盏，“中性”就偏乐观了。[推测]",
+      "如果高收益利差反弹，使G2三项同时满足、黄灯点亮，“信用平稳”的判断就不成立。[推测]",
+      "如果标普重回200日线上方，且小盘和半导体相对均线的缺口明显收窄，“中性”可能偏谨慎。[推测]"
+     ]
+    }
+   },
+   "prompt_sha256": "811abdbe9547dc559776b9ebab9f1c1617ba5c22a1d888b113cf04daea11f667",
+   "revised": false,
+   "risk_view": {
+    "level": "中性",
+    "reasons": [
+     "12月30日红灯、黄灯都灭。W′只亮L1一盏，未到两盏。VIX 16.82，低于80%分位21.01。高收益利差3.51%（观测日12月29日），没有走阔。[系统]",
+     "偏弱的一面在加重：标普低于200日线0.95%，小盘股ETF低5.9%，半导体ETF低17.3%。当天67只标普成分股上涨，431只下跌。[系统][网上]",
+     "10年期美债收益率12月30日仍在5%以上，会议纪要显示多数官员倾向继续加息。这类压力不直接计入系统的灯。[网上][推测]"
+    ],
+    "wrong_if": [
+     "如果VIX升破当日80%分位，同时标普仍在200日线下，W′会达到两盏，“中性”就偏乐观了。[推测]",
+     "如果高收益利差反弹，使G2三项同时满足、黄灯点亮，“信用平稳”的判断就不成立。[推测]",
+     "如果标普重回200日线上方，且小盘和半导体相对均线的缺口明显收窄，“中性”可能偏谨慎。[推测]"
+    ]
+   },
+   "sources": [
+    {
+     "id": "s1",
+     "title": "AP: How major US stock indexes fared Wednesday 12/30/2026",
+     "url": "https://abcnews.com/Business/wireStory/major-us-stock-indexes-fared-wednesday-12302026-139269383"
+    },
+    {
+     "id": "s2",
+     "title": "S&P 500 falls 0.84% to 7,331.44 as major indexes log third straight losing session",
+     "url": "https://ceoeconomy.com/article/nyse-market-close-2026-12-30"
+    },
+    {
+     "id": "s3",
+     "title": "Fed Minutes: Almost All Officials See More Hikes",
+     "url": "https://bivashvlog.com/fed-december-2026-minutes-rate-hikes-2027"
+    },
+    {
+     "id": "s4",
+     "title": "Yahoo Finance: Dow, S&P 500, Nasdaq fall as Fed minutes bolster chances of 2027 hikes",
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html"
+    },
+    {
+     "id": "s5",
+     "title": "Reuters: World shares stay down after hawkish Fed minutes, oil drops",
+     "url": "https://au.investing.com/news/economy-news/world-shares-stay-down-after-hawkish-fed-minutes-oil-drops-4858478"
+    },
+    {
+     "id": "s6",
+     "title": "StockTitan: Stock Market Today, December 30, 2026",
+     "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-30-2026"
+    },
+    {
+     "id": "s7",
+     "title": "Unusual Whales: Musk opens Grok 5 beta; SpaceX shares",
+     "url": "https://unusualwhales.com/news/musk-opens-grok-beta-to-select-users-spacex-shares-2026-12-30"
+    },
+    {
+     "id": "s8",
+     "title": "CNBC: Stocks making the biggest moves Wednesday",
+     "url": "https://www.cnbc.com/2026/12/30/stocks-moving-the-most-today-live-updates.html"
+    },
+    {
+     "id": "s9",
+     "title": "CNBC: Stock market news for Dec. 30, 2026",
+     "url": "https://www.cnbc.com/2026/12/29/stock-market-today-live-updates.html"
+    },
+    {
+     "id": "s10",
+     "title": "TheStreet: A Broad Selloff Wipes Out the S&P 500's December Gain",
+     "url": "https://pro.thestreet.com/market-commentary/a-broad-selloff-wipes-out-the-sp-500s-december-gain-with-one-day-to-go"
+    },
+    {
+     "id": "s11",
+     "title": "Babypips: Financial & Forex Market Recap, Dec. 30, 2026",
+     "url": "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-30"
+    },
+    {
+     "id": "s12",
+     "title": "Finviz Economic Calendar (Dec 30, 2026)",
+     "url": "https://finviz.com/calendar/economic?dateFrom=2026-12-30"
+    },
+    {
+     "id": "s13",
+     "title": "Trading Economics: US 10 Year Treasury Note Yield",
+     "url": "https://tradingeconomics.com/united-states/government-bond-yield"
+    },
+    {
+     "id": "s14",
+     "title": "Reuters/Euronext: World shares stay down after Fed minutes",
+     "url": "https://live.euronext.com/en/financial-news/world-shares-stay-down-after-fed-minutes-oil-drops-us-inventories-rise"
+    },
+    {
+     "id": "s15",
+     "title": "QUE.com: Stocks Slide for Third Day as Fed Minutes Signal More Rate Hikes",
+     "url": "https://que.com/stocks-slide-for-third-day-as-fed-minutes-signal-more-rate-hikes-in-2027/"
+    },
+    {
+     "id": "s16",
+     "title": "Kalkine: How the Week Ahead Stacks Up",
+     "url": "https://kalkine.com/news/general-news/how-the-week-ahead-stacks-up-fed-minutes-home-prices-and-a-new-years-day-break"
+    },
+    {
+     "id": "s17",
+     "title": "Admiral Markets: Week Ahead 4-8 January 2027",
+     "url": "https://admiralmarkets.com/analytics/traders-blog/week-ahead-4-january-2027"
+    },
+    {
+     "id": "s18",
+     "title": "US Economic Calendar (thetrading.tools)",
+     "url": "https://www.thetrading.tools/economic-calendar"
+    },
+    {
+     "id": "s19",
+     "title": "Sirius Investors: Economic Calendar",
+     "url": "https://www.siriusinvestors.com/stock/economic-calendar"
+    }
+   ],
+   "spx_close": 7331.43994140625,
+   "system": {
+    "gaps": [],
+    "history": {
+     "columns": [
+      "日期",
+      "SPX 收盘",
+      "距 90 日高点",
+      "红灯",
+      "等待熄灭天数",
+      "W′",
+      "黄灯",
+      "L1",
+      "L2",
+      "L3",
+      "长期趋势 R"
+     ],
+     "rows": [
+      [
+       "2026-12-23",
+       "7378.44",
+       "-5.6%",
+       "1",
+       "2",
+       "0",
+       "0",
+       "1",
+       "0",
+       "0",
+       "0"
+      ],
+      [
+       "2026-12-24",
+       "7430.93",
+       "-5.0%",
+       "0",
+       "3",
+       "0",
+       "0",
+       "0",
+       "0",
+       "0",
+       "0"
+      ],
+      [
+       "2026-12-28",
+       "7418.97",
+       "-5.1%",
+       "0",
+       "0",
+       "0",
+       "0",
+       "0",
+       "0",
+       "0",
+       "0"
+      ],
+      [
+       "2026-12-29",
+       "7393.40",
+       "-5.4%",
+       "0",
+       "0",
+       "0",
+       "0",
+       "1",
+       "0",
+       "0",
+       "0"
+      ],
+      [
+       "2026-12-30",
+       "7331.44",
+       "-6.2%",
+       "0",
+       "0",
+       "0",
+       "0",
+       "1",
+       "0",
+       "0",
+       "0"
+      ]
+     ]
+    },
+    "note": "W′ 今天亮 1 盏，至少 2 盏才触发。",
+    "oas_date": "2026-12-29",
+    "other": "SPX 1 日 -0.84%，5 日 +0.18%，20 日 -0.98%；相对 50 日均线 -0.75%；距 252 日高点 -6.2%；VIX 16.82；高收益利差 3.51%（前一日所用 3.52%）。",
+    "record_date": "2026-12-30",
+    "sector_date": "2026-12-30",
+    "thresholds": {
+     "columns": [
+      "灯",
+      "指标",
+      "2026-12-29",
+      "2026-12-30",
+      "触发线",
+      "今天状态",
+      "与前一日相比"
+     ],
+     "rows": [
+      [
+       "L1",
+       "收盘相对 200 日均线",
+       "-0.07%",
+       "-0.95%",
+       "低于 0%",
+       "亮",
+       "更深入触发区"
+      ],
+      [
+       "L2",
+       "VIX（括号内为当日 80% 分位）",
+       "15.55（21.01）",
+       "16.82（21.01）",
+       "高于分位值",
+       "灭",
+       "接近触发"
+      ],
+      [
+       "L3",
+       "20 日波动 ÷ 252 日波动",
+       "1.29",
+       "1.29",
+       "高于 1.50",
+       "灭",
+       "基本不变"
+      ],
+      [
+       "G2",
+       "利差较 60 日低点反弹",
+       "16.2%",
+       "15.8%",
+       "≥15%",
+       "满足",
+       "接近解除"
+      ],
+      [
+       "G2",
+       "利差 20 日涨幅",
+       "-4.3%",
+       "-2.5%",
+       "≥7.5%",
+       "不满足",
+       "接近触发"
+      ],
+      [
+       "G2",
+       "利差距 10 日高点回落（百分点）",
+       "0.39",
+       "0.40",
+       "≤0.15",
+       "不满足",
+       "远离触发"
+      ],
+      [
+       "G2",
+       "三项须同时满足",
+       "灭",
+       "灭",
+       "三项都满足",
+       "灭",
+       "—"
+      ]
+     ]
+    },
+    "units": {
+     "columns": [
+      "代码",
+      "名称",
+      "1 日",
+      "22 日",
+      "相对 50 日均线",
+      "相对 200 日均线",
+      "温度",
+      "温度 5 日变化"
+     ],
+     "rows": [
+      [
+       "SPY",
+       "标普500",
+       "-0.9%",
+       "+0.5%",
+       "-0.7%",
+       "-0.6%",
+       "-3",
+       "+0"
+      ],
+      [
+       "QQQ",
+       "纳指100",
+       "-0.8%",
+       "+3.0%",
+       "+0.1%",
+       "-2.6%",
+       "-2",
+       "+0"
+      ],
+      [
+       "IWM",
+       "罗素2000小盘",
+       "-1.5%",
+       "-3.8%",
+       "-3.2%",
+       "-5.9%",
+       "-3",
+       "+0"
+      ],
+      [
+       "SMH",
+       "半导体",
+       "-1.6%",
+       "-0.4%",
+       "-6.9%",
+       "-17.3%",
+       "-3",
+       "+0"
+      ],
+      [
+       "XLK",
+       "科技",
+       "-0.6%",
+       "+3.3%",
+       "-1.4%",
+       "-4.9%",
+       "-2",
+       "+0"
+      ],
+      [
+       "XLF",
+       "金融",
+       "-1.0%",
+       "-2.6%",
+       "-1.1%",
+       "+2.3%",
+       "-3",
+       "-1"
+      ],
+      [
+       "XLE",
+       "能源",
+       "-0.7%",
+       "+2.3%",
+       "-0.2%",
+       "+4.9%",
+       "-1",
+       "+1"
+      ],
+      [
+       "XLV",
+       "医疗",
+       "-0.6%",
+       "-1.5%",
+       "-0.5%",
+       "+10.9%",
+       "-1",
+       "-1"
+      ],
+      [
+       "XLI",
+       "工业",
+       "-0.7%",
+       "+1.7%",
+       "+1.1%",
+       "-2.1%",
+       "-2",
+       "+0"
+      ],
+      [
+       "XLY",
+       "可选消费",
+       "-0.6%",
+       "-1.7%",
+       "+0.4%",
+       "+2.2%",
+       "-1",
+       "-1"
+      ],
+      [
+       "XLP",
+       "必需消费",
+       "-1.3%",
+       "-4.0%",
+       "-1.2%",
+       "+4.9%",
+       "-1",
+       "+0"
+      ],
+      [
+       "XLU",
+       "公用事业",
+       "-1.4%",
+       "-0.9%",
+       "+0.1%",
+       "-0.7%",
+       "-2",
+       "+0"
+      ],
+      [
+       "XLB",
+       "原材料",
+       "-1.7%",
+       "-5.0%",
+       "-3.0%",
+       "-2.5%",
+       "-3",
+       "-1"
+      ]
+     ]
+    }
+   },
+   "watch": [
+    {
+     "due_date": "2027-01-07",
+     "id": "2026-12-30-1",
+     "item": "SPX_VS_MA200",
+     "mode": "期间任一天",
+     "op": ">=",
+     "start_date": "2026-12-31",
+     "text": "标普收盘相对200日均线是否回到0%或以上。12月30日为-0.95%。[系统]",
+     "threshold": 0
+    },
+    {
+     "due_date": "2027-01-07",
+     "id": "2026-12-30-2",
+     "item": "VIX",
+     "mode": "期间任一天",
+     "op": ">",
+     "start_date": "2026-12-31",
+     "text": "VIX收盘是否高于21.01。这是12月30日的80%分位，之后会变动，L2以系统当日值为准。[系统]",
+     "threshold": 21.01
+    },
+    {
+     "due_date": "2027-01-07",
+     "id": "2026-12-30-3",
+     "item": "WPRIME",
+     "mode": "期间任一天",
+     "op": "=",
+     "start_date": "2026-12-31",
+     "text": "原始预警W′是否触发（至少两盏亮）。12月30日只亮L1一盏。[系统]",
+     "threshold": 1
+    },
+    {
+     "due_date": "2027-01-07",
+     "id": "2026-12-30-4",
+     "item": "YELLOW",
+     "mode": "期间任一天",
+     "op": "=",
+     "start_date": "2026-12-31",
+     "text": "黄灯是否点亮（G2三项同时满足）。12月30日为灭。[系统]",
+     "threshold": 1
+    },
+    {
+     "due_date": "2027-01-07",
+     "id": "2026-12-30-5",
+     "item": "DRAWDOWN90",
+     "mode": "期间任一天",
+     "op": ">=",
+     "start_date": "2026-12-31",
+     "text": "距90日最高收盘的跌幅是否达到8%或以上。12月30日为6.2%。这是观察线，不是系统的灯。[系统]",
+     "threshold": 8
+    }
+   ],
+   "web_quotes": [
+    {
+     "change": "-0.83%",
+     "date": "2026-12-30",
+     "name": "纳斯达克综合指数",
+     "source_ids": [
+      "s1"
+     ],
+     "value": "24729.82"
+    },
+    {
+     "change": "-0.98%",
+     "date": "2026-12-30",
+     "name": "道琼斯工业指数",
+     "source_ids": [
+      "s1"
+     ],
+     "value": "49962.51"
+    },
+    {
+     "change": "-1.53%",
+     "date": "2026-12-30",
+     "name": "罗素2000指数",
+     "source_ids": [
+      "s2"
+     ],
+     "value": "2645.17"
+    },
+    {
+     "change": "约-1个基点",
+     "date": "2026-12-30",
+     "name": "10年期美债收益率",
+     "source_ids": [
+      "s2"
+     ],
+     "value": "约5.06%"
+    },
+    {
+     "change": "基本持平",
+     "date": "2026-12-30",
+     "name": "2年期美债收益率",
+     "source_ids": [
+      "s13"
+     ],
+     "value": "约4.87%"
+    },
+    {
+     "change": "约+0.19%",
+     "date": "2026-12-30",
+     "name": "美元指数",
+     "source_ids": [
+      "s11",
+      "s14"
+     ],
+     "value": "约106.99"
+    },
+    {
+     "change": "-2.09%",
+     "date": "2026-12-30",
+     "name": "WTI原油（约收盘价，美元/桶）",
+     "source_ids": [
+      "s11"
+     ],
+     "value": "约77.64"
+    },
+    {
+     "change": "-0.60%",
+     "date": "2026-12-30",
+     "name": "黄金（约收盘价，美元/盎司）",
+     "source_ids": [
+      "s11"
+     ],
+     "value": "约3522"
+    },
+    {
+     "change": "前值57.4，预期56.6",
+     "date": "2026-12-30",
+     "name": "芝加哥PMI（12月）",
+     "source_ids": [
+      "s12"
+     ],
+     "value": "53.9"
+    },
+    {
+     "change": "与29日相近",
+     "date": "2026-12-30",
+     "name": "1月FOMC加息25基点定价",
+     "source_ids": [
+      "s15"
+     ],
+     "value": "约85%"
+    }
+   ]
+  },
+  {
+   "changes": [
+    {
+     "direction": "转差",
      "text": "标普从12月28日的7418.97降到29日的7393.40。[系统] 相对200日线从+0.32%变为-0.07%，L1今日触发。距90日高点从-5.1%变为-5.4%。[系统]",
      "topic": "指数与200日线"
     },
