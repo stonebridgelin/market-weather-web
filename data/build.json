@@ -3,7 +3,7 @@
  "contract": "t03-contract-1",
  "display_rebase_sha256": "ba5e274c42a94f8813894a5a789b9c673cf64669b97f09600f05f908ab69baef",
  "frontend_sha256": "38bd4d3d362a1e3f70d748f7a4e4b9c72dcf3cd92a97cf50c8a38479d834c284",
- "generated_at_et": "2027-01-01T19:10:21-05:00",
+ "generated_at_et": "2027-01-01T22:40:20-05:00",
  "generator_sha256": "daf055281f2ba641ca563c38ea9867ce8783fdb58f333e0ecbdc80c0cfac3f2b",
  "input_fingerprint": {
   "ledger": [
@@ -30,7 +30,7 @@
  "phase": "not_before_T0",
  "prefix_end_date": "2026-12-31",
  "trend_display": true,
- "version": "5a6c942452ba1278e27402b77b5acc62c05ff6db60d5ff10e6381a41b3f165a9",
- "wprime_display_sha256": "2a78fcfc2fc8ae017396d2fce6a7ebd31a683de633b4b9a7e605415b1cf41159",
+ "version": "3db0a83eeee09e8deec0459c02dd7e63317619955b4613e649def156d7804d8a",
+ "wprime_display_sha256": "fee51e823f2d2e2b30e9e99939b0f29eb71147af068a0460407e2a6ff4c2748f",
  "wprime_launch_date": "2026-11-16"
 }
